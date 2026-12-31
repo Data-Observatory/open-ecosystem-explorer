@@ -10,6 +10,10 @@ sources:
   - url: https://clarivate.com/products/
     title: Clarivate — products
     accessed: 2026-09-04
+  - url: https://clarivate.com/academia-government/scientific-and-academic-research/research-funding-analytics/esploro-research-portal/
+    title: Clarivate — Esploro
+    accessed: 2026-12-31
+    note: Says that Esploro includes an institutional repository.
   - url: https://www.digital-science.com/products/
     title: Digital Science — products
     accessed: 2026-11-15

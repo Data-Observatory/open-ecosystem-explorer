@@ -4,4 +4,4 @@ relationNotes:
   depends-on@orcid: "Pulls assets from ORCID records and pushes assets, grants and employment to them."
   depends-on@ror: "Stores ROR IDs for organisation units and sends them to DataCite with the asset metadata."
 body: |-
-  Esploro came to Clarivate with the 2021 acquisition of ProQuest. It adds a third product, alongside Web of Science and Converis, under the same parent.
+  Esploro came to Clarivate with the 2021 acquisition of ProQuest. It adds a third product, alongside Web of Science and Converis, under the same parent. According to Clarivate, Esploro includes an institutional repository.
