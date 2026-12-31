@@ -20,6 +20,6 @@ sources:
   - url: https://eosc.eu/eosc-association
     accessed: 2026-12-31
     note: Legal entity established to govern EOSC, formed on 29 July 2020 with four founding members; 250 members and observers.
-  - url: https://ror.org/03sj9b840
+  - url: https://api.ror.org/v2/organizations/03sj9b840
     accessed: 2026-12-31
-    note: Type (nonprofit), country (Belgium) and identifiers, read through the ROR API.
+    note: Type (nonprofit), country (Belgium) and identifiers, in the ROR record.
