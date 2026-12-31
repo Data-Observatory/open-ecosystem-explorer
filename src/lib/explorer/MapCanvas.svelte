@@ -194,14 +194,14 @@
 			/>
 		{/each}
 		{#each captions as caption (caption.id)}
-			{@const screen = project(caption, geometry.cam, vp)}
+			{const screen = $derived(project(caption, geometry.cam, vp))}
 			<text class="caption" x={screen.x} y={screen.y} text-anchor="middle">{caption.text}</text>
 		{/each}
 	</g>
 
 	{#each drawn as node (node.id)}
-		{@const text = labelLayout(node.spec, node.meta.label)}
-		{@const size = sizeOf(node.spec.tier)}
+		{const text = $derived(labelLayout(node.spec, node.meta.label))}
+		{const size = $derived(sizeOf(node.spec.tier))}
 		<g
 			transform="translate({node.x.toFixed(1)} {node.y.toFixed(1)})"
 			opacity={node.o * (node.spec.tone === 'muted' ? (dense ? 0.22 : 0.45) : 1)}
@@ -226,8 +226,8 @@
 				<NodeGlyph family={node.meta.family} {size} />
 				{#if node.spec.label}
 					{#if node.spec.tone === 'focus'}
-						{@const font = fontOf(node.spec.tier)}
-						{@const w = Math.max(...text.lines.map((l) => l.length)) * font * 0.62 + 14}
+						{const font = $derived(fontOf(node.spec.tier))}
+						{const w = $derived(Math.max(...text.lines.map((l) => l.length)) * font * 0.62 + 14)}
 						<rect
 							class="plate"
 							x={text.anchor === 'middle'
