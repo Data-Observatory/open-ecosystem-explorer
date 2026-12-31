@@ -2,4 +2,4 @@ summary: Modelo de intercambio de información de investigación de euroCRIS, re
 relationNotes:
   developed-by@eurocris: 'CERIF es mantenido y desarrollado por un grupo de trabajo de euroCRIS.'
 body: |-
-  CERIF es un modelo de intercambio de información de investigación usado en sistemas de información de investigación (CRIS). euroCRIS prepara una refactorización, CERIF-Core, que aún no ha sido aprobada como estándar oficial.
+  CERIF es un modelo de intercambio de información de investigación usado en sistemas de información de investigación (CRIS). euroCRIS ya no desarrolla el modelo clásico y trabaja en una versión más modular, CERIF-Core (CERIF 2.0), que aún no ha sido aprobada como estándar oficial.
