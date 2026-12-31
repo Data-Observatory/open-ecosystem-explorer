@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+### Unverified claims checked against primary sources (2026-12-31)
+
+- LA Referencia: nine member countries (it said eleven plus Spain), as named on its own site, and a dated record count from its own catalogue (issue #13). Its relation to RedCLARA now cites the management agreement of December 2018 (#17).
+- Digital Commons: Pure and Interfolio are sourced from Elsevier's own product pages (#14).
+- Zenodo: no CoreTrustSeal certificate, current or past, was found; the entry's note says so (#15).
+- arXiv: early implementation of OAI-PMH is sourced (compliant with the Santa Fe Convention in February 2000), and the claim that the protocol grew out of its needs is dropped (#16).
+- DOAJ and IS4OA: still no notice that the handover is complete, and IS4OA is still an active company in the UK register; the text says so and the issue stays open (#18).
+- CoARA: Crossref and DataCite are not among its signatories or members, so no relation is added (#20).
+- ILDA added (nonprofit, Uruguay), related to open data and an endorser of the Open Data Charter (#24). The map has 190 entries and 391 connections.
+- SPIE: its not-for-profit status and its headquarters in Bellingham, Washington, were read on its own page in a browser, and the note about search excerpts is gone (#64).
+
 ### Repository housekeeping (2026-11-15)
 
 - Chile and data-sharing content, taken from a Spanish-language course deck on university open science policy. The deck is a checklist, not a source: every entry was read in its primary source (LeyChile for the laws, the policy PDF, clacso.org, the UK Data Service, 5stardata.info, the ODI, the European Commission's interoperability framework, Piwowar et al. 2018). Nineteen new entries: Laws 21.838, 21.719, 20.285 and 21.105, the Consejo para la Transparencia, the Ministry of Science, CLACSO and FOLEC; personal data, anonymisation, pseudonymisation, the Five Safes, the ODI Data Spectrum, 5-star open data and the interoperability levels; green, gold, hybrid and bronze open access. Law 21.838 is the main addition: it puts a deposit duty for publicly funded research and a national repository run by ANID into law, in force from 1 March 2027. The ANID policy now records that it asks for article DOIs and rests on FAIR. Three stories: the Chilean rules for research data, sharing data about people, and the colours of open access. Validate: 189 entities, 389 edges, 0 errors, 97 warnings (all name-mention hints), 8 stories.
