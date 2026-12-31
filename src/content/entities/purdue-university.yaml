@@ -1,0 +1,22 @@
+type: organization
+name: Purdue University
+url: https://www.purdue.edu/
+status: active
+governance: academic
+orgKind: university
+country: US
+prominence: detail
+identifiers:
+  ror: 02dqehb95
+  wikidata: Q217741
+tags:
+  - region:north-america
+lastReviewed: 2026-12-31
+relations: []
+sources:
+  - url: https://www.re3data.org/about
+    accessed: 2026-12-31
+    note: Says re3data is managed and operated by KIT and Purdue University Libraries.
+  - url: https://ror.org/02dqehb95
+    accessed: 2026-12-31
+    note: Name, country and identifiers, read through the ROR API.
