@@ -1,5 +1,7 @@
-# OECD FORD level-1 fields (A.3 proposes level 2 / ~40 terms; seeded here at
-# level 1 for Phase 1 and extended as real content needs finer terms).
+# The six broad fields (level 1) of the OECD FORD classification, plus
+# `multidisciplinary`, which is ours. Labels follow Table 2.2 of the Frascati
+# Manual 2015: English edition (OECD) and Spanish edition (FECYT, 2018). Level 2
+# (about 40 fields) is deliberately not used: see specs.md A.3.
 natural-sciences:
   label: { es: Ciencias naturales, en: Natural sciences }
 engineering-technology:
@@ -7,10 +9,10 @@ engineering-technology:
 medical-health-sciences:
   label: { es: Ciencias médicas y de la salud, en: Medical and health sciences }
 agricultural-sciences:
-  label: { es: Ciencias agrícolas, en: Agricultural sciences }
+  label: { es: Ciencias agrícolas y veterinarias, en: Agricultural and veterinary sciences }
 social-sciences:
   label: { es: Ciencias sociales, en: Social sciences }
 humanities:
-  label: { es: Humanidades, en: Humanities }
+  label: { es: Humanidades y artes, en: Humanities and the arts }
 multidisciplinary:
   label: { es: Multidisciplinario, en: Multidisciplinary }
