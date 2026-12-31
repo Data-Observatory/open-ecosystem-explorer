@@ -12,11 +12,15 @@ since: '1967'
 prominence: extended
 tags:
 - region:latam
-lastReviewed: &id001 2026-11-23
+lastReviewed: 2026-11-23
 relations: []
 sources:
 - url: https://www.clacso.org/en/what-is-clacso/
-  accessed: *id001
+  accessed: 2026-11-23
   note: Describes CLACSO as an international non-governmental institution with associative status in UNESCO,
     created in 1967, that brings together research and postgraduate centres in social sciences and humanities.
     Executive Secretariat in Buenos Aires.
+- url: https://www.coara.org/news/project-news/coara-welcomes-clacso-as-a-steering-board-observer/
+  accessed: 2026-12-31
+  note: CoARA's announcement of 24 April 2024 that CLACSO, through FOLEC, joins its Steering Board as an
+    observer. An observer is not a member, so no member-of relation is recorded.

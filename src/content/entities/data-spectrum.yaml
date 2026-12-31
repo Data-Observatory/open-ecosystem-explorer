@@ -9,17 +9,17 @@ governance: not-applicable
 prominence: extended
 tags:
 - region:global
-lastReviewed: &id001 2026-11-23
+lastReviewed: 2026-12-31
 relations:
 - predicate: related-to
   target: open-data
   note: Places open data at one end of a range that runs from closed through shared to open.
   verified:
-    date: *id001
+    date: 2026-12-31
     url: https://theodi.org/insights/tools/the-data-spectrum/
 sources:
 - url: https://theodi.org/insights/tools/the-data-spectrum/
-  accessed: *id001
+  accessed: 2026-12-31
   note: The Open Data Institute's Data Spectrum, a tool to understand the language of data from closed
-    to shared to open data; its graphics are CC-BY. The page shows the spectrum as graphics, so the intermediate
-    steps were not read as text.
+    to shared to open data. The five steps were read from the graphic on the page. The page says the graphics
+    are CC-BY; the graphic itself carries a CC BY-SA mark.
