@@ -143,7 +143,7 @@
 	<nav aria-label={m.glossary_letters_label()} class="mt-6">
 		<ul class="flex flex-wrap gap-1 text-sm">
 			{#each groups as group (group.letter)}
-				{@const shown = group.entries.some((entry) => visibleIds.has(entry.id))}
+				{const shown = $derived(group.entries.some((entry) => visibleIds.has(entry.id)))}
 				<li>
 					<a
 						href={`#${letterId(group.letter)}`}
@@ -166,7 +166,7 @@
 	{/if}
 
 	{#each groups as group (group.letter)}
-		{@const shown = group.entries.some((entry) => visibleIds.has(entry.id))}
+		{const shown = $derived(group.entries.some((entry) => visibleIds.has(entry.id)))}
 		<section
 			id={letterId(group.letter)}
 			aria-labelledby={`${letterId(group.letter)}-h`}

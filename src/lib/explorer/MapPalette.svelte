@@ -156,7 +156,7 @@
 				onpointermove={() => (active = i)}
 			>
 				{#if option.kind === 'entry'}
-					{@const node = store.index.byId.get(option.id)}
+					{const node = $derived(store.index.byId.get(option.id))}
 					<svg viewBox="-8 -8 16 16" class="mt-1 h-4 w-4 shrink-0" aria-hidden="true">
 						{#if node}<NodeGlyph family={node.family} size={11} />{/if}
 					</svg>
