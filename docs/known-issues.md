@@ -158,7 +158,7 @@ Labels: `unverified`
 
 `doaj.yaml` has an `operated-by: is4oa` edge with `until: "2026"`. The end of the transition is still not announced.
 
-Checked on 2026-12-31: `https://doaj.org/about/` still says IS4OA "will continue to operate until mid-2026"; neither the DOAJ blog nor `is4oa.org` has a completion notice; the UK company register (no. 08307499) shows the company as active, with a confirmation statement of 26 November 2026; its accounts to 30 November 2025 still describe it as operating DOAJ.
+Checked on 2026-12-31: `https://doaj.org/about/` still says IS4OA "will continue to operate until mid-2026"; neither the DOAJ blog nor `is4oa.org` has a completion notice; the UK company register (no. 08307499) shows the company as active, with a confirmation statement of 26 November 2026; its accounts to 30 November 2025 still describe it as operating DOAJ. Read in a browser the same day, `is4oa.org` still calls itself the parent holding company for DOAJ.
 
 To do: when DOAJ or the register gives an end date, set `until` to it (`YYYY-MM`) and update the status of `is4oa.yaml`.
 
@@ -178,7 +178,7 @@ Resolved on 2026-12-31. Neither is listed among the 998 signatories of the Agree
 
 Issue: #23
 
-Status (2026-12-31): partly resolved. All five have a sourced `depends-on: orcid`; Pure, Esploro and Symplectic Elements also have `depends-on: ror`. No first-party page on ROR support was found for Converis or Interfolio.
+Status (2026-12-31): partly resolved. All five have a sourced `depends-on: orcid`; Pure, Esploro and Symplectic Elements also have `depends-on: ror`. No first-party page on ROR support was found for Converis or Interfolio; a second search on the same day, including Interfolio's help site and ROR's posts on Clarivate, found none either.
 
 Labels: `modelling`, `sources`
 
@@ -206,9 +206,9 @@ Labels: `deferred`
 
 Decided 2026-11-12 (`specs.md` section 12, Q12, partly open): the critical views `vertical-integration`, `cost-of-exit`, `open-content-closed-governance` and `index-coverage` stay out of the newcomer path: they are not linked from the home page or the map, only from the Preguntas page (`/{loc}/views/`), under the guided stories. To be revisited once the concept layer and glossary have been in use, as an expert-mode section of the map.
 
-Queries re-checked against the graph on 2026-12-31: all four resolve. `open-content-closed-governance` returns one entry (Figshare), `index-coverage` seven indexes, `vertical-integration` twelve `owned-by` relations, `cost-of-exit` its six curated entries. One text goes further than the graph: `vertical-integration` says Elsevier, Clarivate and Digital Science each own an index, an institutional system and a repository, but Clarivate has no repository here (Web of Science is an index; Converis and Esploro are both typed `cris`).
+Queries re-checked against the graph on 2026-12-31: all four resolve. `open-content-closed-governance` returns one entry (Figshare), `index-coverage` seven indexes, `vertical-integration` twelve `owned-by` relations, `cost-of-exit` its six curated entries. `vertical-integration` says Elsevier, Clarivate and Digital Science each own an index, an institutional system and a repository. For Clarivate the repository is part of Esploro, which stays typed `cris`: its product page says "Esploro includes an institutional repository" (read 2026-12-31). The view now says so and cites that page.
 
-To do: decide whether the views also get an expert-mode link on the map, and either source a Clarivate repository or reword that sentence.
+To do: decide whether the views also get an expert-mode link on the map.
 
 ---
 
@@ -222,7 +222,7 @@ Labels: `unverified`, `content`, `deferred`
 
 - **re3data licence.** Resolved 2026-12-31: no public code or licence was found on re3data.org, so the claim that the codebase is open source was removed.
 - **CERIF status.** Resolved 2026-12-31: CERIF-Core is still not approved as the official standard, and euroCRIS says the classic model is not being further developed (README of `EuroCRIS/CERIF-DataModel`).
-- **Converis end of life.** specs.md A.4: no announcement was found, so none is recorded; commentary on a Converis/Esploro merger is not modelled. Searched again on 2026-12-31 with the same result; `clarivate.com` refuses scripts, so its product page needs a browser.
+- **Converis end of life.** specs.md A.4: no announcement was found, so none is recorded; commentary on a Converis/Esploro merger is not modelled. Searched again on 2026-12-31 with the same result. Read in a browser that day, Clarivate's English address for Converis redirects to a general page that does not name the product, while the Korean product page still presents it. That is not an announcement, so the entry stays `active`; the owner can ask Clarivate.
 - **OpenDOAR operator.** Resolved 2026-12-31: `opendoar.ac.uk` is a Jisc site. It says the service is under review, with an update due in January 2027.
 - **Deployment.** specs.md Q7: live at `oee.dataobservatory.net` (AWS, 2026-11-14), the deploy workflow deploys every green change on `main`, with no manual approval (`infra/README.md`). Per-PR previews and the weekly link check are not built (see the issue tracker).
 - **`REQUIRE_FULL_I18N`.** Off by default (`src/lib/invariants/config.ts`); a missing locale prose file is one aggregated warning rather than an error.

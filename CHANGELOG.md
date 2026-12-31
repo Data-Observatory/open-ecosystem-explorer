@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Entry into force of Law 21.719, Clarivate pages and infra tools (2026-12-31)
+
+- Law 21.719 on personal data now has its date of entry into force, 15 October 2027, set by Law 21.855 of November 2026 and read on LeyChile (issue #72). The story on Chile's rules for research data says so too.
+- Clarivate's product page says that Esploro includes an institutional repository. The vertical integration question now cites it, and Esploro points to the page's current address (issue #26).
+- Converis: the English address of its product page redirects to a general page that does not name it, while the Korean page still presents it. No announcement was found, so the entry stays active and its sources say this (issue #29).
+- The infra code runs with `tsx` instead of `ts-node` and uses TypeScript 7; the CloudFormation template is the same (issue #46). The site itself stays on TypeScript 6, because typescript-eslint does not accept 7 yet.
+- The templates use Svelte's declaration tags instead of the deprecated `{@const}`; the built pages are the same.
+
 ### Sources re-read and pending entries (2026-12-31)
 
 - OpenDOAR now points to its own site, `opendoar.ac.uk`, which says the service is under review with an update due in January 2027 (issues #7, #65). Its relation to COAR is removed: the roadmap page that supported it is gone, and COAR has run its own repository directory since July 2025.
