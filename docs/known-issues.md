@@ -37,6 +37,8 @@ To do:
 
 Issue: #7
 
+Status (2026-12-31): resolved. OpenDOAR has its own site, `opendoar.ac.uk`, which answers scripts; the entity url and sources point there. The COAR relation was removed: the roadmap page is gone and COAR now runs its own directory.
+
 Labels: `sources`
 
 `opendoar.yaml` uses `https://v2.sherpa.ac.uk/opendoar/` as both its entity `url` and a source. Observed: HTTP 403 to automated requests on 2026-11-13. The claims it supports were checked by hand on 2026-09-04 only.
@@ -47,6 +49,8 @@ To do: re-verify in a browser and record which claim each page supports; conside
 
 Issue: #8
 
+Status (2026-12-31): resolved. `ror.org` still refuses scripts, so the claims were read in the public repository of ROR's website (`ror-community/ror-site`), which the entry now cites.
+
 Labels: `sources`, `unverified`
 
 `https://ror.org/about/` and `https://ror.org/about/faqs/` are cited by `ror.yaml` (three `operated-by` edges with `verified.url: https://ror.org/about/`, and a FAQ source). Observed: HTTP 429 on 2026-11-13, so the pages could not be re-read in the last pass. In practice the ROR claims currently rest on the `ror-community/ror-schema` repository and the DataCite metadata schema documentation (used for the `related-to: metadata` edge).
@@ -56,6 +60,8 @@ To do: re-read `ror.org/about` in a browser or after rate limits lift and confir
 ### 1.4 `web.archive.org` snapshot used as the `sherpa-romeo` entity URL
 
 Issue: #9
+
+Status (2026-12-31): resolved. The url is Jisc's own statement of the merge; the launch date comes from Jisc's announcement as carried by UKSG.
 
 Labels: `sources`, `content`
 
@@ -77,6 +83,8 @@ To do: find a first-party statement that Figshare is operated by Digital Science
 
 Issue: #11
 
+Status (2026-12-31): resolved. The edge cites the Digital Science product page.
+
 Labels: `sources`, `content`
 
 `src/content/entities/dimensions.yaml`: `operated-by: digital-science` has `verified.url: https://en.wikipedia.org/wiki/Dimensions_(database)` and the note records that the former Digital Science portfolio page was unreachable. A governance edge (I32) should cite a primary source.
@@ -86,6 +94,8 @@ To do: cite a first-party source (for example dimensions.ai, which presents Dime
 ### 1.7 Membership edges to check by hand (Jisc, Oxford, Lyrasis, CDL)
 
 Issue: #12
+
+Status (2026-12-31): resolved. All five listings were read (CoARA, COAR, W3C and the DataCite API) and carry a `verified` record.
 
 Labels: `sources`, `unverified`
 
@@ -168,6 +178,8 @@ Resolved on 2026-12-31. Neither is listed among the 998 signatories of the Agree
 
 Issue: #23
 
+Status (2026-12-31): partly resolved. All five have a sourced `depends-on: orcid`; Pure, Esploro and Symplectic Elements also have `depends-on: ror`. No first-party page on ROR support was found for Converis or Interfolio.
+
 Labels: `modelling`, `sources`
 
 None of the five CRIS entities (`pure`, `converis`, `esploro`, `symplectic-elements`, `interfolio`) has a relation to `orcid` or `ror`, although CRIS products are widely documented to support both. The edges are left out only because no source has been checked.
@@ -208,10 +220,10 @@ Issues: re3data licence #27, CERIF #28, Converis #29. The other bullets are note
 
 Labels: `unverified`, `content`, `deferred`
 
-- **re3data licence.** `re3data.yaml` note: "Codebase is open source; exact licence not verified in this pass."
-- **CERIF status.** `cerif.yaml` note: CERIF-Core "has not been approved as the official standard yet" as of 2026-11-12; earlier wording that classic CERIF is no longer developed "could not be verified and was removed". Re-check on euroCRIS.
-- **Converis end of life.** specs.md A.4: no announcement was found, so none is recorded; commentary on a Converis/Esploro merger is not modelled.
-- **OpenDOAR operator.** `opendoar.yaml` note: operator relationship "recorded as historical/current best-known, may need revisiting" (see 1.1).
+- **re3data licence.** Resolved 2026-12-31: no public code or licence was found on re3data.org, so the claim that the codebase is open source was removed.
+- **CERIF status.** Resolved 2026-12-31: CERIF-Core is still not approved as the official standard, and euroCRIS says the classic model is not being further developed (README of `EuroCRIS/CERIF-DataModel`).
+- **Converis end of life.** specs.md A.4: no announcement was found, so none is recorded; commentary on a Converis/Esploro merger is not modelled. Searched again on 2026-12-31 with the same result; `clarivate.com` refuses scripts, so its product page needs a browser.
+- **OpenDOAR operator.** Resolved 2026-12-31: `opendoar.ac.uk` is a Jisc site. It says the service is under review, with an update due in January 2027.
 - **Deployment.** specs.md Q7: live at `oee.dataobservatory.net` (AWS, 2026-11-14), the deploy workflow deploys every green change on `main`, with no manual approval (`infra/README.md`). Per-PR previews and the weekly link check are not built (see the issue tracker).
 - **`REQUIRE_FULL_I18N`.** Off by default (`src/lib/invariants/config.ts`); a missing locale prose file is one aggregated warning rather than an error.
 - **Layout generation.** The committed `src/generated/graph-layout.json` must be regenerated (`npm run layout:generate`) after any edge or entity change; `npm run layout:check` fails when it is stale. As of the "label separation always converges" fix the overlap guarantee no longer depends on the particular edge set.

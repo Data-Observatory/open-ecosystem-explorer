@@ -1,6 +1,6 @@
 # Open Ecosystem Explorer — Technical Specification
 
-**Status:** Draft v0.6 — implemented, and checked against the code and content in November 2026 (191 entities, 392 edges, 21 predicates; validation, typecheck, unit, e2e and accessibility suites pass). Deployed on 2026-11-14 at `https://oee.dataobservatory.net` (CDK stack in `infra/`, S3 and CloudFront). CI is on GitHub, `main` takes pull requests only, and every green change on `main` is deployed by the deploy workflow (§10, §12 Q7).
+**Status:** Draft v0.6 — implemented, and checked against the code and content in November 2026 (196 entities, 404 edges, 21 predicates; validation, typecheck, unit, e2e and accessibility suites pass). Deployed on 2026-11-14 at `https://oee.dataobservatory.net` (CDK stack in `infra/`, S3 and CloudFront). CI is on GitHub, `main` takes pull requests only, and every green change on `main` is deployed by the deploy workflow (§10, §12 Q7).
 **Format reference:** [`Data-Observatory/repository-crisis-scorecards-assesment`](https://github.com/Data-Observatory/repository-crisis-scorecards-assesment) `specs.md` — structure and rigour only. None of its content, scoring engine, or question bank carries over.
 **Content source of truth:** *Manual breve del ecosistema de información de investigación*, Rodrigo Roa López de Heredia, Data Observatory, September 2026 (internal memo, Spanish). Appendix A is derived from it; memo sections are cited as **[M§n]**. Every factual claim taken from the memo has been checked against a primary source; corrections and their sources are logged in **A.4**, and the corrected value is what the spec states.
 **Sections marked 🟡 are still open for the owner's decision.** All are enumerated in §12.
@@ -362,7 +362,7 @@ Each rule is a pure predicate in `src/lib/invariants/rules.ts`, exercised agains
 
 `npm run validate` prints `N entities, M edges, X errors, Y warnings, translation coverage per locale` and groups errors by file. Exit codes: `0` clean, `1` errors, `2` runner crash.
 
-**Strict i18n (`REQUIRE_FULL_I18N`).** The owner's target is 100% prose in every locale, and it has been reached (191 entities in `es` and `en`), so strict mode is on: the constant `REQUIRE_FULL_I18N` in `src/lib/invariants/config.ts` is `true`, and each missing prose file is an ERROR on the entity's facts file (`no 'en' prose file …`) that fails `npm run build`. The environment variable of the same name overrides the constant per run (`REQUIRE_FULL_I18N=0 npm run validate` downgrades the gap to one aggregated WARN per locale, for example while adding a third language). `tests/unit/invariants/concept-and-modes.test.ts` covers both modes.
+**Strict i18n (`REQUIRE_FULL_I18N`).** The owner's target is 100% prose in every locale, and it has been reached (196 entities in `es` and `en`), so strict mode is on: the constant `REQUIRE_FULL_I18N` in `src/lib/invariants/config.ts` is `true`, and each missing prose file is an ERROR on the entity's facts file (`no 'en' prose file …`) that fails `npm run build`. The environment variable of the same name overrides the constant per run (`REQUIRE_FULL_I18N=0 npm run validate` downgrades the gap to one aggregated WARN per locale, for example while adding a third language). `tests/unit/invariants/concept-and-modes.test.ts` covers both modes.
 
 ### 5.6 Views: the memo's five fault lines as saved queries — CONFIRMED for v1
 
@@ -441,7 +441,7 @@ export type LocaleCode = typeof locales[number]['code'];
 
 ### 6.2 Scale and modes
 
-The corpus is 191 entities and 392 edges at the time of writing (confirmed range 50–300, Q3). Showing it all at once is not readable, so:
+The corpus is 196 entities and 404 edges at the time of writing (confirmed range 50–300, Q3). Showing it all at once is not readable, so:
 
 | Mode | What is drawn | Positions |
 |---|---|---|
@@ -668,7 +668,7 @@ Live since 2026-11-14 at `https://oee.dataobservatory.net`, first deployed by ha
 
 **Q2 — Content pipeline. ✅ CONFIRMED: no import, LLM-agent-assisted incremental curation.** Specified in §8.3 and §8.4, with N14 added. The seed content is converted once by an agent from the frozen schema; thereafter the user directs an LLM agent to edit YAML directly, and the schema plus I1–I35 is the safety net. Entity files remain one-file-per-change and a human merges every PR.
 
-**Q3 — Scale. ✅ CONFIRMED: 50–300 entities** (191 entities and 392 edges at the time of writing, about 2 relations per entity). The map caps (§6) are the knob if density grows.
+**Q3 — Scale. ✅ CONFIRMED: 50–300 entities** (196 entities and 404 edges at the time of writing, about 2 relations per entity). The map caps (§6) are the knob if density grows.
 
 **Q4 — Audience. ✅ CONFIRMED: all audiences via progressive disclosure**, specified in §7.1. Public-facing, so C7 applies at full strength. The shipped form is two reading modes (newcomer default, expert mode) plus the entity page's collapsed "Details" (§7).
 
@@ -798,7 +798,7 @@ Every claim below was checked against a primary source on **2026-09-03**. Where 
 | Scopus and Pure are Elsevier | **Confirmed, and extended** | Both current Elsevier (RELX) products. Elsevier **also** owns bepress/Digital Commons (2017) and Interfolio (2022) — an index, a CRIS, a faculty system and a repository platform in one portfolio. | https://www.elsevier.com/products/pure · https://scholarlykitchen.sspnet.org/2022/04/25/elsevier-acquire-interfolio/ |
 | Web of Science and Converis are Clarivate | **Confirmed, and extended** | Converis is a current Clarivate product (no end-of-life announcement found — see below). Clarivate **also** holds Ex Libris **Esploro** via the 2021 ProQuest acquisition. | https://clarivate.com/products/scientific-and-academic-research/research-funding-and-analytics/converis/ |
 | Dimensions, Symplectic Elements and Figshare are Digital Science | **Confirmed** | All three are Digital Science brands, alongside Altmetric, Overleaf, ReadCube, Writefull, IFI CLAIMS and metaphacts. Digital Science is **100% owned by Holtzbrinck Publishing Group**, which holds a **53%** share in Springer Nature. Leadership changed 1 Aug 2026 (Stephen Leicht CEO); ownership did not. | https://www.digital-science.com/press-releases/digital-science-appoints-stephen-leicht-as-ceo/ |
-| OpenAlex → OurResearch; Semantic Scholar → Allen Institute for AI; The Lens → Cambia | **Confirmed** | All three operators current. | https://openalex.org/ · https://www.semanticscholar.org/about · https://www.lens.org/ |
+| OpenAlex → OurResearch (named OpenAlex since September 2025, legally Impactstory, Inc.); Semantic Scholar → Allen Institute for AI; The Lens → Cambia | **Confirmed** | All three operators current. | https://openalex.org/ · https://www.semanticscholar.org/about · https://www.lens.org/ |
 | SciELO and Redalyc belong with OpenAIRE and LA Referencia in the regional layer | **Layer confirmed, type corrected** | Same layer, different type — see the Q1(a) decision in §12 and the `publishing-platform` row in A.1. | see §12 Q1(a) |
 | — (not in the memo) | **Could not verify** | No announcement of a Converis end-of-life or retirement date was found; the spec therefore records no such claim. Commentary describes Clarivate as working to combine Converis and Esploro, which is a market observation, not a product announcement, and is not modelled. | — |
 | — (not in the memo) | **Freshness flag** | euroCRIS states the classic CERIF model is not being further developed and that CERIF-Core / CERIF 2.0 is not yet approved as the official standard. Model CERIF with `status` reflecting this and re-check. | https://eurocris.org/ · https://github.com/EuroCRIS/CERIF-Core |
