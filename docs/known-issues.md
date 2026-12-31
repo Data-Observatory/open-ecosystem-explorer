@@ -164,16 +164,6 @@ Labels: `modelling`, `unverified`
 
 Resolved on 2026-12-31. Neither is listed among the 998 signatories of the Agreement published on `coara.org`, nor on the coalition's membership page (both read in full; OpenAIRE is in both). No edge is added.
 
-### 3.4 Sherpa Romeo / Open Policy Finder merge
-
-Issue: #22
-
-Labels: `modelling`
-
-The two are kept as separate entities (`sherpa-romeo` is `status: superseded`; `open-policy-finder` has `supersedes: sherpa-romeo`). Merging them into one entity with a `since` date would leave `supersedes` with zero edges, which I12 rejects, so the superseded record is kept as a historical node. Juliet and Fact, also folded into Open Policy Finder, are not modelled.
-
-To do: revisit if another real `supersedes` pair appears, or record the Sherpa history in a `note` on one entity and drop the historical node.
-
 ### 3.5 ORCID-CRIS and ROR-CRIS edges are unsourced
 
 Issue: #23
