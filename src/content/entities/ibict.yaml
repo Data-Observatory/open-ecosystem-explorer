@@ -1,0 +1,25 @@
+type: organization
+name: Instituto Brasileiro de Informação em Ciência e Tecnologia
+aka:
+  - IBICT
+  - Ibict
+  - Brazilian Institute of Information in Science and Technology
+url: https://www.gov.br/ibict/pt-br
+status: active
+governance: public-agency
+orgKind: research-institute
+country: BR
+prominence: detail
+identifiers:
+  ror: 006c42y96
+tags:
+  - region:latam
+lastReviewed: 2026-12-31
+relations: []
+sources:
+  - url: https://www.gov.br/ibict/pt-br
+    accessed: 2026-12-31
+    note: Research unit linked to Brazil's Ministry of Science, Technology and Innovation (MCTI), devoted to scientific and technological information.
+  - url: https://ror.org/006c42y96
+    accessed: 2026-12-31
+    note: Name, country and identifier, read through the ROR API.
