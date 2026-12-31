@@ -28,9 +28,9 @@
 		<div class="flex items-start justify-between gap-3">
 			<p class="text-xs font-semibold tracking-wide text-blue-700 uppercase">
 				{m.map_story_label()}
-				<span class="font-medium text-zinc-600" data-testid="story-progress"
-					>· {m.map_story_progress({ n: step + 1, total: story.steps.length })}</span
-				>
+				<span class="font-medium text-zinc-600" data-testid="story-progress">
+					· {m.map_story_progress({ n: step + 1, total: story.steps.length })}
+				</span>
 			</p>
 			<button
 				type="button"

@@ -169,37 +169,39 @@
 		<p class="mt-3 leading-relaxed">{m.about_downloads_intro()}</p>
 		<ul class="mt-3 list-disc space-y-2 pl-6" data-testid="downloads">
 			<li>
-				<a href={fileHref('/data/entities.csv')} class={linkClass} data-sveltekit-reload download
-					>{m.download_entities()}</a
-				>
+				<a href={fileHref('/data/entities.csv')} class={linkClass} data-sveltekit-reload download>
+					{m.download_entities()}
+				</a>
 			</li>
 			<li>
-				<a href={fileHref('/data/relations.csv')} class={linkClass} data-sveltekit-reload download
-					>{m.download_relations()}</a
-				>
+				<a href={fileHref('/data/relations.csv')} class={linkClass} data-sveltekit-reload download>
+					{m.download_relations()}
+				</a>
 			</li>
 			<li>
-				<a href={fileHref('/data/graph.json')} class={linkClass} data-sveltekit-reload
-					>{m.download_graph()}</a
-				>
+				<a href={fileHref('/data/graph.json')} class={linkClass} data-sveltekit-reload>
+					{m.download_graph()}
+				</a>
 			</li>
 			<li>
 				{m.download_entity_json()}
 				<a
 					href={fileHref(`/entity/${about.exampleEntity}.json`)}
 					class={[linkClass, 'font-mono text-sm break-all']}
-					data-sveltekit-reload>/entity/{about.exampleEntity}.json</a
+					data-sveltekit-reload
 				>
+					/entity/{about.exampleEntity}.json
+				</a>
 			</li>
 			<li>
-				<a href={fileHref(`/${data.locale}/feed.xml`)} class={linkClass} data-sveltekit-reload
-					>{m.download_feed()}</a
-				>
+				<a href={fileHref(`/${data.locale}/feed.xml`)} class={linkClass} data-sveltekit-reload>
+					{m.download_feed()}
+				</a>
 			</li>
 			<li>
-				<a href={fileHref('/sitemap.xml')} class={linkClass} data-sveltekit-reload
-					>{m.download_sitemap()}</a
-				>
+				<a href={fileHref('/sitemap.xml')} class={linkClass} data-sveltekit-reload>
+					{m.download_sitemap()}
+				</a>
 			</li>
 		</ul>
 	</section>
@@ -211,8 +213,9 @@
 			<ExternalLink
 				href={NEW_ISSUE_CHOOSER_URL}
 				class="text-blue-700 underline decoration-blue-700/40 underline-offset-2 hover:text-blue-900"
-				>{m.about_contribute_issues_link()}</ExternalLink
 			>
+				{m.about_contribute_issues_link()}
+			</ExternalLink>
 		</p>
 		<!-- eslint-disable-next-line svelte/no-at-html-tags -- escaped by renderMarkdown, repository content -->
 		<div class="prose-content mt-3" lang="en">{@html about.contributeHtml}</div>

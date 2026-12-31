@@ -187,29 +187,29 @@
 		<div class="mx-auto max-w-5xl px-6">
 			<ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm">
 				<li>
-					<a href={`${href('about')}#downloads` as ResolvedPathname} class={linkClass}
-						>{m.footer_data()}</a
-					>
+					<a href={`${href('about')}#downloads` as ResolvedPathname} class={linkClass}>
+						{m.footer_data()}
+					</a>
 				</li>
 				<li>
-					<a href={`${href('about')}#contribute` as ResolvedPathname} class={linkClass}
-						>{m.footer_contribute()}</a
-					>
+					<a href={`${href('about')}#contribute` as ResolvedPathname} class={linkClass}>
+						{m.footer_contribute()}
+					</a>
 				</li>
 				<li>
-					<ExternalLink href={NEW_ISSUE_CHOOSER_URL} class={linkClass} data-testid="footer-suggest"
-						>{m.footer_suggest()}</ExternalLink
-					>
+					<ExternalLink href={NEW_ISSUE_CHOOSER_URL} class={linkClass} data-testid="footer-suggest">
+						{m.footer_suggest()}
+					</ExternalLink>
 				</li>
 				<li>
-					<a href={href('changelog')} class={linkClass} data-testid="last-updated"
-						>{m.footer_changelog()}</a
-					>
+					<a href={href('changelog')} class={linkClass} data-testid="last-updated">
+						{m.footer_changelog()}
+					</a>
 				</li>
 				<li>
-					<a href={fileHref(`/${locale}/feed.xml`)} class={linkClass} data-sveltekit-reload
-						>{m.footer_feed()}</a
-					>
+					<a href={fileHref(`/${locale}/feed.xml`)} class={linkClass} data-sveltekit-reload>
+						{m.footer_feed()}
+					</a>
 				</li>
 				{#if consentState.ready}
 					<li>

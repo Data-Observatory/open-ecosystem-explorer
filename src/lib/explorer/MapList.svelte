@@ -68,8 +68,9 @@
 							</svg>
 							<span
 								class={['flex-1', theme.id === 'centre' && 'font-heading text-lg font-semibold']}
-								>{node.name}</span
 							>
+								{node.name}
+							</span>
 							<span aria-hidden="true" class="text-zinc-400">→</span>
 						</a>
 					</li>

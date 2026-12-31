@@ -249,8 +249,10 @@
 					{m.map_search_button()}
 					<kbd
 						class="rounded border border-zinc-300 px-1.5 text-xs leading-5 text-zinc-600"
-						aria-hidden="true">/</kbd
+						aria-hidden="true"
 					>
+						/
+					</kbd>
 				</button>
 
 				{#if trail.length > 0 && !store.story}
@@ -264,23 +266,27 @@
 								<button
 									type="button"
 									class="rounded-full px-2 py-1 hover:bg-zinc-100 hover:text-zinc-900"
-									onclick={() => store.select(null)}>{m.map_trail_start()}</button
+									onclick={() => store.select(null)}
 								>
+									{m.map_trail_start()}
+								</button>
 							</li>
 							{#each trail as crumb, i (crumb.id)}
 								<li class="flex min-w-0 items-center gap-1">
 									<span aria-hidden="true" class="text-zinc-400">›</span>
 									{#if i === trail.length - 1}
-										<span class="truncate px-2 py-1 font-medium text-zinc-900" aria-current="true"
-											>{crumb.label}</span
-										>
+										<span class="truncate px-2 py-1 font-medium text-zinc-900" aria-current="true">
+											{crumb.label}
+										</span>
 									{:else}
 										<button
 											type="button"
 											class="truncate rounded-full px-2 py-1 hover:bg-zinc-100 hover:text-zinc-900"
 											onclick={() => pick(crumb.id, 'elsewhere')}
-											data-crumb={crumb.id}>{crumb.label}</button
+											data-crumb={crumb.id}
 										>
+											{crumb.label}
+										</button>
 									{/if}
 								</li>
 							{/each}
@@ -327,8 +333,10 @@
 								]}
 								aria-pressed={store.url.view === view}
 								onclick={() => store.setView(view)}
-								data-testid="map-view-{view}">{text}</button
+								data-testid="map-view-{view}"
 							>
+								{text}
+							</button>
 						{/each}
 					</div>
 				{/if}
@@ -359,9 +367,9 @@
 							></path>
 						{/if}
 					</svg>
-					<span class="sr-only @3xl:not-sr-only"
-						>{full ? m.map_fullscreen_exit() : m.map_fullscreen()}</span
-					>
+					<span class="sr-only @3xl:not-sr-only">
+						{full ? m.map_fullscreen_exit() : m.map_fullscreen()}
+					</span>
 				</button>
 				<button
 					type="button"
@@ -453,20 +461,26 @@
 							type="button"
 							class={round}
 							aria-label={m.map_zoom_out()}
-							onclick={() => store.zoom(1 / 1.4, undefined, true)}>−</button
+							onclick={() => store.zoom(1 / 1.4, undefined, true)}
 						>
+							−
+						</button>
 						<button
 							type="button"
 							class={round}
 							aria-label={m.map_zoom_in()}
-							onclick={() => store.zoom(1.4, undefined, true)}>+</button
+							onclick={() => store.zoom(1.4, undefined, true)}
 						>
+							+
+						</button>
 						<button
 							type="button"
 							class={[round, 'w-auto px-3 text-sm']}
 							onclick={() => store.fit()}
-							data-testid="map-fit">{m.map_zoom_fit()}</button
+							data-testid="map-fit"
 						>
+							{m.map_zoom_fit()}
+						</button>
 					</div>
 				{/if}
 			{/if}

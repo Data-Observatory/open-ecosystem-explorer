@@ -249,9 +249,9 @@
 						font-size={fontOf(node.spec.tier)}
 					>
 						{#each text.lines as line, i (i)}
-							<tspan x={text.x} dy={i === 0 ? 0 : text.lh}
-								>{line}{i < text.lines.length - 1 ? ' ' : ''}</tspan
-							>
+							<tspan x={text.x} dy={i === 0 ? 0 : text.lh}>
+								{line}{i < text.lines.length - 1 ? ' ' : ''}
+							</tspan>
 						{/each}
 					</text>
 				{/if}

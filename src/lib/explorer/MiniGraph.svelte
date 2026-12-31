@@ -68,7 +68,9 @@
 			href={mapHref}
 			class="font-medium text-blue-700 underline decoration-blue-700/40 underline-offset-2 hover:text-blue-900"
 			data-requires-js
-			data-testid="see-on-map">{m.entity_see_on_map()} <span aria-hidden="true">→</span></a
+			data-testid="see-on-map"
 		>
+			{m.entity_see_on_map()} <span aria-hidden="true">→</span>
+		</a>
 	</figcaption>
 </figure>

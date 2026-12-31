@@ -92,13 +92,13 @@
 						{#if sentence.selfIsSubject}
 							{entity.name}
 							{sentence.verb}
-							<a href={href(`entity/${sentence.other.id}`)} class={linkClass}
-								>{sentence.other.name}</a
-							>.
+							<a href={href(`entity/${sentence.other.id}`)} class={linkClass}>
+								{sentence.other.name}
+							</a>.
 						{:else}
-							<a href={href(`entity/${sentence.other.id}`)} class={linkClass}
-								>{sentence.other.name}</a
-							>
+							<a href={href(`entity/${sentence.other.id}`)} class={linkClass}>
+								{sentence.other.name}
+							</a>
 							{sentence.verb}
 							{entity.name}.
 						{/if}
@@ -132,9 +132,9 @@
 		<summary
 			class="cursor-pointer list-none rounded-2xl px-5 py-4 font-heading text-lg font-semibold text-zinc-900 hover:bg-zinc-50"
 		>
-			<span aria-hidden="true" class="mr-2 inline-block transition-transform group-open:rotate-90"
-				>›</span
-			>{m.entity_details()}
+			<span aria-hidden="true" class="mr-2 inline-block transition-transform group-open:rotate-90">
+				›
+			</span>{m.entity_details()}
 		</summary>
 		<div class="space-y-8 px-5 pt-2 pb-6">
 			{#if entity.aka.length > 0}
@@ -161,9 +161,9 @@
 						<tbody>
 							{#each entity.attributes as row (row.key)}
 								<tr class="border-b border-zinc-100 align-top">
-									<th scope="row" class="py-2 pr-4 font-medium whitespace-nowrap text-zinc-700"
-										>{row.key}</th
-									>
+									<th scope="row" class="py-2 pr-4 font-medium whitespace-nowrap text-zinc-700">
+										{row.key}
+									</th>
 									<td class="py-2 break-words">{row.value}</td>
 								</tr>
 							{/each}
@@ -173,17 +173,17 @@
 							</tr>
 							{#if entity.disciplines.length > 0}
 								<tr class="border-b border-zinc-100 align-top">
-									<th scope="row" class="py-2 pr-4 font-medium text-zinc-700"
-										>{m.entity_disciplines()}</th
-									>
+									<th scope="row" class="py-2 pr-4 font-medium text-zinc-700">
+										{m.entity_disciplines()}
+									</th>
 									<td class="py-2">{entity.disciplines.join(', ')}</td>
 								</tr>
 							{/if}
 							{#if entity.geography.length > 0}
 								<tr class="border-b border-zinc-100 align-top">
-									<th scope="row" class="py-2 pr-4 font-medium text-zinc-700"
-										>{m.entity_geography()}</th
-									>
+									<th scope="row" class="py-2 pr-4 font-medium text-zinc-700">
+										{m.entity_geography()}
+									</th>
 									<td class="py-2">{entity.geography.join(', ')}</td>
 								</tr>
 							{/if}
@@ -199,9 +199,9 @@
 				<ul class="mt-2 list-disc space-y-1 pl-6 text-sm">
 					{#each entity.sources as source (source.url)}
 						<li class="break-words">
-							<ExternalLink href={source.url} class={linkClass}
-								>{source.title ?? source.url}</ExternalLink
-							>
+							<ExternalLink href={source.url} class={linkClass}>
+								{source.title ?? source.url}
+							</ExternalLink>
 							({m.entity_accessed({ date: source.accessed })}){#if source.note}: {source.note}{/if}
 						</li>
 					{/each}
@@ -210,9 +210,9 @@
 
 			<p class="text-sm text-zinc-700">{m.entity_last_reviewed({ date: entity.lastReviewed })}</p>
 			<p class="text-sm">
-				<a href={fileHref(`/entity/${entity.id}.json`)} class={linkClass} data-sveltekit-reload
-					>{m.entity_raw_json()}</a
-				>
+				<a href={fileHref(`/entity/${entity.id}.json`)} class={linkClass} data-sveltekit-reload>
+					{m.entity_raw_json()}
+				</a>
 			</p>
 		</div>
 	</details>
@@ -222,13 +222,17 @@
 		<ExternalLink
 			href={entryIssueUrl('description', entity.id, entity.name)}
 			class={linkClass}
-			data-testid="entity-suggest-description">{m.entity_suggest_description()}</ExternalLink
+			data-testid="entity-suggest-description"
 		>
+			{m.entity_suggest_description()}
+		</ExternalLink>
 		·
 		<ExternalLink
 			href={entryIssueUrl('connection', entity.id, entity.name)}
 			class={linkClass}
-			data-testid="entity-suggest-connection">{m.entity_suggest_connection()}</ExternalLink
+			data-testid="entity-suggest-connection"
 		>
+			{m.entity_suggest_connection()}
+		</ExternalLink>
 	</p>
 </article>
