@@ -212,7 +212,7 @@ To do: decide whether the views also get an expert-mode link on the map, and re-
 
 ### 5.1 Open smaller items
 
-Issues: re3data licence #27, CERIF #28, Converis #29, discipline vocabulary #30. The other bullets are notes, not tasks.
+Issues: re3data licence #27, CERIF #28, Converis #29. The other bullets are notes, not tasks.
 
 Labels: `unverified`, `content`, `deferred`
 
@@ -221,6 +221,5 @@ Labels: `unverified`, `content`, `deferred`
 - **Converis end of life.** specs.md A.4: no announcement was found, so none is recorded; commentary on a Converis/Esploro merger is not modelled.
 - **OpenDOAR operator.** `opendoar.yaml` note: operator relationship "recorded as historical/current best-known, may need revisiting" (see 1.1).
 - **Deployment.** specs.md Q7: live at `oee.dataobservatory.net` (AWS, 2026-11-14), the deploy workflow deploys every green change on `main`, with no manual approval (`infra/README.md`). Per-PR previews and the weekly link check are not built (see the issue tracker).
-- **Discipline vocabulary.** specs.md A.3: `vocab/disciplines.yaml` (OECD FORD level 2) is marked as requiring confirmation.
 - **`REQUIRE_FULL_I18N`.** Off by default (`src/lib/invariants/config.ts`); a missing locale prose file is one aggregated warning rather than an error.
 - **Layout generation.** The committed `src/generated/graph-layout.json` must be regenerated (`npm run layout:generate`) after any edge or entity change; `npm run layout:check` fails when it is stale. As of the "label separation always converges" fix the overlap guarantee no longer depends on the particular edge set.
