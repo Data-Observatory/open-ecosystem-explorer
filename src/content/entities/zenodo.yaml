@@ -11,7 +11,8 @@ persistentIdScheme:
 accessModel: mixed
 note: "Codebase is open source: Zenodo runs on InvenioRDM, released under the
   MIT licence; the deployed instance itself has no separate package-level SPDX
-  id."
+  id. No CoreTrustSeal certification was found on 2026-12-31: Zenodo is neither in
+  the register of current certificates nor in the archive of past ones."
 prominence: core
 identifiers:
   wikidata: Q22661177
@@ -19,7 +20,7 @@ tags:
   - function:deposit
   - function:preservation
   - openness:open-content
-lastReviewed: 2026-11-12
+lastReviewed: 2026-12-31
 relations:
   - predicate: operated-by
     target: cern
@@ -53,3 +54,9 @@ sources:
   - url: https://about.zenodo.org/
     accessed: 2026-11-12
     note: Launched May 2013; OpenAIRE was commissioned by the EC, and CERN, an OpenAIRE partner, provided the capability.
+  - url: https://amt.coretrustseal.org/certificates/
+    accessed: 2026-12-31
+    note: Register of current CoreTrustSeal certificates; Zenodo is not listed.
+  - url: https://dataverse.nl/dataverse/coretrustseal
+    accessed: 2026-12-31
+    note: Archive of CoreTrustSeal certificates; none has Zenodo in its title.
