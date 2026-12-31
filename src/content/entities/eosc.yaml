@@ -18,11 +18,24 @@ identifiers:
 tags:
   - function:aggregation
   - region:europe
-lastReviewed: 2026-09-04
+lastReviewed: 2026-12-31
 note: Federated infrastructure with an EU Node, re-procured in 2026 on a
-  four-year framework. Governed by the EOSC Association,
-  a nonprofit confederation of research organisations and infrastructures.
+  four-year framework. The EOSC Tripartite Governance coordinates three parties, the
+  European Commission for the EU, the EOSC Association for the research community, and
+  the EOSC Steering Board for the member states and associated countries.
 relations:
+  - predicate: governed-by
+    target: eosc-association
+    note: The legal entity established to govern EOSC; represents the research community in its tripartite governance.
+    verified:
+      date: 2026-12-31
+      url: https://eosc.eu/eosc-association
+  - predicate: governed-by
+    target: european-commission
+    note: Represents the EU in the tripartite governance, with the EOSC Association and the EOSC Steering Board.
+    verified:
+      date: 2026-12-31
+      url: https://eosc.eu/tripartite-collaboration
   - predicate: interoperates-with
     target: openaire
     note: OpenAIRE is a core service provider for the EOSC EU Node's discovery and
@@ -36,8 +49,11 @@ relations:
 sources:
   - url: https://open-science-cloud.ec.europa.eu/
     accessed: 2026-09-04
-  - url: https://eosc.eu/
-    accessed: 2026-09-04
-    note: EOSC Association, the body that governs EOSC.
+  - url: https://eosc.eu/eosc-association
+    accessed: 2026-12-31
+    note: The EOSC Association is the legal entity established to govern EOSC.
+  - url: https://eosc.eu/tripartite-collaboration
+    accessed: 2026-12-31
+    note: The EOSC Tripartite Governance and its three parties.
   - url: https://www.openaire.eu/openaire-and-eosc
     accessed: 2026-09-04
