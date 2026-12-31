@@ -1,6 +1,6 @@
 type: index
 name: Sherpa Romeo
-url: https://web.archive.org/web/20241101000000*/v2.sherpa.ac.uk/romeo/
+url: https://openpolicyfinder.jisc.ac.uk/whats-new/16-03-2026
 status: superseded
 governance: public-agency
 outputLicence: open
@@ -13,13 +13,20 @@ identifiers:
   wikidata: Q16172543
 tags:
   - function:indexing
-lastReviewed: 2026-09-04
+lastReviewed: 2026-12-31
 note: Retained as a historical record of the service merged into Open Policy
   Finder on 4 Nov 2024, so the supersedes edge has a real target rather than
-  being asserted with nothing on the other end.
+  being asserted with nothing on the other end. The service has no page of its own
+  any more, so the url is Jisc's statement of the merge.
 relations:
   - predicate: operated-by
     target: jisc
 sources:
+  - url: https://openpolicyfinder.jisc.ac.uk/whats-new/16-03-2026
+    accessed: 2026-12-31
+    note: Jisc says it moved from the legacy Sherpa services (Romeo, Juliet and FACT) to a single platform, Open Policy Finder.
+  - url: https://www.uksg.org/newsletter/uksg-enews-576/sherpa-services-combined-into-new-user-friendly-platform-open-policy-finder/
+    accessed: 2026-12-31
+    note: Jisc's launch announcement as carried by UKSG, dated 4 November 2024.
   - url: https://openpolicyfinder.jisc.ac.uk/
     accessed: 2026-09-04
