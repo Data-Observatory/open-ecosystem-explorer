@@ -12,34 +12,34 @@ identifiers:
 tags:
   - function:identification
   - region:global
-lastReviewed: 2026-11-12
+lastReviewed: 2026-12-31
 relations:
   - predicate: operated-by
     target: datacite
-    note: One of three founding operating partners, alongside Crossref and CDL, via
-      a shared Memorandum of Agreement.
+    note: One of the three organisations that govern and operate ROR, with Crossref
+      and CDL, under a Memorandum of Agreement.
     verified:
-      date: 2026-09-04
-      url: https://ror.org/about/
+      date: 2026-12-31
+      url: https://github.com/ror-community/ror-site/blob/dev/content/about/_index.md
   - predicate: operated-by
     target: crossref
-    note: Founding operating partner; Crossref's accounting team handles ROR's
+    note: One of the three governing organisations; its accounting team handles ROR's
       day-to-day financial administration.
     verified:
-      date: 2026-09-04
-      url: https://ror.org/about/
+      date: 2026-12-31
+      url: https://github.com/ror-community/ror-site/blob/dev/content/about/_index.md
   - predicate: operated-by
     target: california-digital-library
-    note: Founding operating partner.
+    note: One of the three governing organisations.
     verified:
-      date: 2026-09-04
-      url: https://ror.org/about/
+      date: 2026-12-31
+      url: https://github.com/ror-community/ror-site/blob/dev/content/about/_index.md
   - predicate: funded-by
     target: scoss
-    note: SCOSS-funded infrastructure since its first funding cycle.
+    note: Selected by SCOSS in November 2022 for its 2023-2025 funding cycle.
     verified:
-      date: 2026-09-04
-      url: https://scoss.org/what-is-scoss/
+      date: 2026-12-31
+      url: https://github.com/ror-community/ror-site/blob/dev/content/about/financials.md
   - predicate: is-a
     target: persistent-identifier
   - predicate: related-to
@@ -53,8 +53,12 @@ relations:
         accessed: 2026-11-13
         note: 'ROR identifiers carried in creator affiliation metadata (affiliationIdentifierScheme ROR).'
 sources:
-  - url: https://ror.org/about/
-    accessed: 2026-09-04
-  - url: https://ror.org/about/faqs/
-    accessed: 2026-11-12
-    note: ROR is completely open (CC0 data, open API) and noncommercial; operated by California Digital Library, Crossref and DataCite.
+  - url: https://github.com/ror-community/ror-site/blob/dev/content/about/_index.md
+    accessed: 2026-12-31
+    note: The text of ror.org/about in the public repository of ROR's website (ror.org itself refuses scripts). Governance, financial administration by Crossref, CC0 data.
+  - url: https://github.com/ror-community/ror-site/blob/dev/content/about/faqs.md
+    accessed: 2026-12-31
+    note: The text of ror.org/about/faqs. ROR is completely open (CC0 data, open API) and noncommercial; operated by California Digital Library, Crossref and DataCite.
+  - url: https://github.com/ror-community/ror-site/blob/dev/content/blog/2022-11-22-scoss-selects-ror.md
+    accessed: 2026-12-31
+    note: ROR's announcement that SCOSS selected it, 22 November 2022.
