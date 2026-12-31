@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+### Sources re-read and pending entries (2026-12-31)
+
+- OpenDOAR now points to its own site, `opendoar.ac.uk`, which says the service is under review with an update due in January 2027 (issues #7, #65). Its relation to COAR is removed: the roadmap page that supported it is gone, and COAR has run its own repository directory since July 2025.
+- re3data is operated by the Karlsruhe Institute of Technology and Purdue University Libraries, according to its own About page; the entry said DataCite. Both are new entries. The claim that its codebase is open source had no source and is removed (issue #27).
+- OurResearch took the name OpenAlex in September 2025. The entry (same id) now carries the legal name, Impactstory, Inc., with OurResearch as an alternative name (issue #65).
+- The five CRIS products have a sourced relation to ORCID; Pure, Esploro and Symplectic Elements also to ROR (issue #23). No first-party page on ROR support was found for Converis or Interfolio.
+- CERIF: euroCRIS states that the classic model is not being further developed, and CERIF-Core is still not approved (issue #28).
+- ROR, Sherpa Romeo and Dimensions cite pages that could be read, and the memberships of Jisc, Oxford, LYRASIS and the California Digital Library were read again (issues #8, #9, #11, #12). ROR's SCOSS note no longer says "first funding cycle": it was selected in November 2022.
+- New entries from issue #72: the EOSC Association, with the tripartite governance of EOSC; dARK, marked as a pilot; and IBICT. The Data Spectrum lists its five steps, read from the ODI's graphic, and CLACSO records its observer seat in CoARA's Steering Board as text, since an observer is not a member.
+- Links to `openaire.eu` stay as they are: on 2026-12-31 every page tried on that site except the home page answered 404, including pages its own menu links to, which points to a fault of the site.
+
 ### Modelling and wording decisions (2026-12-31)
 
 - Spanish relation labels no longer agree in gender with the entry they follow: "con operación de" instead of "operado por", "bajo la gobernanza de" instead of "gobernado por", and so on for 13 labels, in the forms a native speaker proposed (issue #19). "del que dependen", which had the same problem, is now "como base de". The connection issue form uses the same words, and a unit test rejects participles.
