@@ -1,7 +1,8 @@
 summary: re3data es un registro de repositorios de datos de investigación, que ayuda
   a elegir dónde depositar datos.
 relationNotes:
-  depends-on@datacite: Integrado como servicio de DataCite desde 2022.
+  operated-by@kit: Gestionado y operado por el KIT junto con las bibliotecas de Purdue University.
+  operated-by@purdue-university: Gestionado y operado por las bibliotecas de Purdue University junto con el KIT.
   related-to@research-repository: 'Un registro de repositorios de datos de investigación, que sirve para elegir dónde depositar datos.'
 body: |-
-  re3data es un registro de repositorios de datos de investigación que financiadores y editoriales citan como fuente para verificar dónde depositar datos.
+  re3data es un registro de repositorios de datos de investigación que financiadores y editoriales citan como fuente para verificar dónde depositar datos. Lo gestionan el Instituto Tecnológico de Karlsruhe y las bibliotecas de Purdue University, y DataCite es socio del servicio.

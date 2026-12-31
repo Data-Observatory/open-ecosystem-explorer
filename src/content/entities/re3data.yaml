@@ -4,8 +4,10 @@ url: https://www.re3data.org
 status: active
 governance: nonprofit
 outputLicence: open
-codebase: open-source
-note: Codebase is open source; exact licence not verified in this pass.
+note: No public source code or software licence was found on re3data.org (2026-12-31),
+  so no codebase value is given. The site licenses its records as CC0 and its other
+  content as CC BY 4.0. The FAQ says the service took shape under the auspices of
+  DataCite and remains its partner service.
 indexKind: registry
 selectivity: editorial-board
 inclusionCriteria: published
@@ -18,16 +20,19 @@ tags:
   - function:indexing
   - openness:open-content
   - openness:bulk-downloadable
-lastReviewed: 2026-09-04
+lastReviewed: 2026-12-31
 relations:
-  - predicate: depends-on
-    target: datacite
-    note: Integrated as a DataCite service in 2022.
   - predicate: operated-by
-    target: datacite
-    note: Continues to operate as a DataCite service since the 2022 integration.
+    target: kit
+    note: Managed and operated by KIT with Purdue University Libraries; KIT is the legal provider of the site.
     verified:
-      date: 2026-09-04
+      date: 2026-12-31
+      url: https://www.re3data.org/about
+  - predicate: operated-by
+    target: purdue-university
+    note: Managed and operated by Purdue University Libraries with KIT.
+    verified:
+      date: 2026-12-31
       url: https://www.re3data.org/about
   - predicate: related-to
     target: research-repository
@@ -37,4 +42,8 @@ relations:
         accessed: 2026-11-13
 sources:
   - url: https://www.re3data.org/about
-    accessed: 2026-09-04
+    accessed: 2026-12-31
+    note: Managed and operated by the Karlsruhe Institute of Technology and Purdue University Libraries; records under CC0, other content under CC BY 4.0.
+  - url: https://www.re3data.org/faq
+    accessed: 2026-12-31
+    note: History of the registry; DataCite described as a partner.

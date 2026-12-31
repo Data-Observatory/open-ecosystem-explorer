@@ -1,0 +1,25 @@
+type: organization
+name: Karlsruhe Institute of Technology
+aka:
+  - KIT
+  - Karlsruher Institut für Technologie
+url: https://www.kit.edu/
+status: active
+governance: academic
+orgKind: university
+country: DE
+prominence: detail
+identifiers:
+  ror: 04t3en479
+  wikidata: Q309988
+tags:
+  - region:europe
+lastReviewed: 2026-12-31
+relations: []
+sources:
+  - url: https://www.re3data.org/about
+    accessed: 2026-12-31
+    note: Says re3data is managed and operated by KIT and Purdue University Libraries.
+  - url: https://ror.org/04t3en479
+    accessed: 2026-12-31
+    note: Name, country and identifiers, read through the ROR API.
