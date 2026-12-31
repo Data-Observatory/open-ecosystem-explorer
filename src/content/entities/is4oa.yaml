@@ -12,13 +12,16 @@ identifiers:
   wikidata: Q62391725
 tags:
   - region:global
-lastReviewed: 2026-11-12
+lastReviewed: 2026-12-31
 relations: []
 sources:
   - url: https://is4oa.org/
     accessed: 2026-09-04
   - url: https://doaj.org/about/
-    accessed: 2026-11-12
+    accessed: 2026-12-31
     note: Calls IS4OA the previous managing organisation for DOAJ, which will
       continue to operate until mid-2026 when the transition to the Foundation is
-      complete; no completion or closure notice found as of 2026-11-12.
+      complete; no completion or closure notice found as of 2026-12-31.
+  - url: https://find-and-update.company-information.service.gov.uk/company/08307499
+    accessed: 2026-12-31
+    note: UK company register. Community interest company, status active; last confirmation statement dated 26 November 2026.

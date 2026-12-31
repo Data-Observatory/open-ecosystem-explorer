@@ -31,10 +31,10 @@ relations:
   - predicate: operated-by
     target: is4oa
     until: "2026"
-    note: Previous managing organisation; per doaj.org/about it operates until
-      mid-2026 (transition end); closure unconfirmed at 2026-11-12.
+    note: Previous managing organisation, due to operate until mid-2026; no
+      completion notice found at 2026-12-31, so only the year is given.
     verified:
-      date: 2026-11-12
+      date: 2026-12-31
       url: https://doaj.org/about/
   - predicate: related-to
     target: posi
