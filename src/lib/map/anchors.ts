@@ -7,7 +7,9 @@ import type { EntityType, PredicateFamilyId } from '../model/types.js';
 /**
  * The 15 nodes of the default view: the 12 `prominence: core` concepts plus
  * the three identifiers a newcomer meets first. Sorted; every id must exist
- * in the corpus (tests/unit/map/anchors.test.ts).
+ * in the corpus (tests/unit/map/anchors.test.ts). FAIR is left out on purpose
+ * (issue #57): it is one step away, through research data management, open data
+ * and metadata.
  */
 export const DEFAULT_ANCHOR_IDS: readonly string[] = [
 	'citation-index',
