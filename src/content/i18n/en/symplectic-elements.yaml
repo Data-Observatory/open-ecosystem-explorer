@@ -1,4 +1,7 @@
 summary: Symplectic Elements is a commercial research information system (CRIS) from
   Digital Science that institutions use to record their research activity.
+relationNotes:
+  depends-on@orcid: "Reads identifiers of works from connected ORCID records and can write works to them."
+  depends-on@ror: "Enriches its external organisation records with ROR data, refreshed about every 30 days."
 body: |-
   Symplectic Elements is Digital Science's CRIS, alongside Dimensions and Figshare, under the same ownership chain leading to Holtzbrinck.

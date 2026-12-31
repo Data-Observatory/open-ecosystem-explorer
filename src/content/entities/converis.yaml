@@ -25,6 +25,16 @@ relations:
       integrations engine.
   - predicate: is-a
     target: cris
+  - predicate: depends-on
+    target: orcid
+    note: Researchers can link their ORCID iD and synchronise works between ORCID and Converis.
+    verified:
+      date: 2026-12-31
+      url: https://info.orcid.org/collect-connect-using-cris-systems/
+    sources:
+      - url: https://info.orcid.org/collect-connect-using-cris-systems/
+        accessed: 2026-12-31
+        note: "ORCID's page on CRIS systems, undated and written for Converis 5.10.5 or higher."
 sources:
   - url: https://clarivate.com/products/scientific-and-academic-research/research-funding-and-analytics/converis/
     accessed: 2026-09-04

@@ -20,6 +20,26 @@ relations:
     note: Esploro harvests and enriches asset metadata from Web of Science.
   - predicate: is-a
     target: cris
+  - predicate: depends-on
+    target: orcid
+    note: Pulls assets from ORCID records and pushes assets, grants and employment to them.
+    verified:
+      date: 2026-12-31
+      url: https://knowledge.exlibrisgroup.com/Esploro/Product_Documentation/Esploro_Online_Help_(English)/Ongoing_Maintenance_and_Administration/ORCID_in_Esploro
+    sources:
+      - url: https://knowledge.exlibrisgroup.com/Esploro/Product_Documentation/Esploro_Online_Help_(English)/Ongoing_Maintenance_and_Administration/ORCID_in_Esploro
+        accessed: 2026-12-31
+        note: "Esploro help: push to and pull from ORCID."
+  - predicate: depends-on
+    target: ror
+    note: Stores ROR IDs for organisation units and sends them to DataCite with the asset metadata.
+    verified:
+      date: 2026-12-31
+      url: https://knowledge.exlibrisgroup.com/Esploro/Release_Notes/2021/Esploro_2021_Release_Notes
+    sources:
+      - url: https://knowledge.exlibrisgroup.com/Esploro/Release_Notes/2021/Esploro_2021_Release_Notes
+        accessed: 2026-12-31
+        note: "January 2021 release: ROR ID support for organisation units."
 sources:
   - url: https://clarivate.com/products/scientific-and-academic-research/research-funding-and-analytics/esploro/
     accessed: 2026-11-15
