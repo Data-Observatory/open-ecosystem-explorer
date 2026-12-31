@@ -1,5 +1,6 @@
 summary: datos.gob.cl is the Chilean State's open data portal, where public institutions publish datasets that anyone can search and download.
 relationNotes:
+  operated-by@ministerio-de-hacienda: Through its digital government secretariat (Secretaría de Gobierno Digital).
   is-a@open-data-portal: The State's national open data portal.
   related-to@open-data: Publishes public-sector data for reuse in apps and research.
 body: |-

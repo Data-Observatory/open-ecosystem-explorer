@@ -16,9 +16,21 @@ tags:
   - function:deposit
 geography:
   - cl
-lastReviewed: 2026-11-13
-note: Run under Chile's Ministerio de Hacienda per the portal's own page; no entity exists for the ministry, so no operated-by edge is authored.
+lastReviewed: 2026-12-31
 relations:
+  - predicate: operated-by
+    target: ministerio-de-hacienda
+    note: Through its digital government secretariat (Secretaría de Gobierno Digital).
+    verified:
+      date: 2026-12-31
+      url: https://datos.gob.cl/about
+    sources:
+      - url: https://datos.gob.cl/about
+        accessed: 2026-12-31
+        note: '"Perteneciente al Ministerio de Hacienda".'
+      - url: https://digital.gob.cl/media/noticias/portal-de-datos-abiertos-ha-recibido-42-mil-visitas-en-un-mes/
+        accessed: 2026-12-31
+        note: The portal is "una iniciativa de la Secretaría de Gobierno Digital del Ministerio de Hacienda".
   - predicate: is-a
     target: open-data-portal
     note: The State's national open data portal.

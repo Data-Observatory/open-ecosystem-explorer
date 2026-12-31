@@ -1,5 +1,6 @@
 summary: datos.gob.cl es el portal de datos abiertos del Estado de Chile, donde las instituciones públicas publican conjuntos de datos que cualquiera puede buscar y descargar.
 relationNotes:
+  operated-by@ministerio-de-hacienda: A través de su Secretaría de Gobierno Digital.
   is-a@open-data-portal: El portal nacional de datos abiertos del Estado.
   related-to@open-data: Publica datos del sector público para reutilizarlos en aplicaciones e investigación.
 body: |-

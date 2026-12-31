@@ -1,0 +1,21 @@
+type: organization
+name: Ministry of Finance of Chile
+aka:
+  - Ministerio de Hacienda
+url: https://www.hacienda.cl/
+status: active
+governance: public-agency
+orgKind: government-agency
+country: CL
+prominence: detail
+tags:
+  - region:chile
+lastReviewed: 2026-12-31
+relations: []
+sources:
+  - url: https://www.hacienda.cl/ministerio/mision-y-objetivos
+    accessed: 2026-12-31
+    note: Mission (fiscal policy and public finances); its objectives include modernising the State and the use of technology and data in public administration.
+  - url: https://digital.gob.cl/media/noticias/portal-de-datos-abiertos-ha-recibido-42-mil-visitas-en-un-mes/
+    accessed: 2026-12-31
+    note: Names the digital government secretariat (Secretaría de Gobierno Digital) as part of this ministry.
