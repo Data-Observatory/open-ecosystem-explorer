@@ -17,6 +17,6 @@ sources:
   - url: https://www.re3data.org/about
     accessed: 2026-12-31
     note: Says re3data is managed and operated by KIT and Purdue University Libraries.
-  - url: https://ror.org/02dqehb95
+  - url: https://api.ror.org/v2/organizations/02dqehb95
     accessed: 2026-12-31
-    note: Name, country and identifiers, read through the ROR API.
+    note: Name, country and identifiers, in the ROR record.
