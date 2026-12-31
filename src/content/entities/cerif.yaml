@@ -10,11 +10,12 @@ identifiers:
   wikidata: Q2986818
 tags:
   - function:registration
-lastReviewed: 2026-11-12
+lastReviewed: 2026-12-31
 note: CERIF-Core (the refactored CERIF, output of the CERIF Refactoring Pilot
   started by euroCRIS in 2021) is experimental and "has not been approved as the
-  official standard yet" as of 2026-11-12. Earlier wording that classic CERIF is
-  no longer developed could not be verified and was removed.
+  official standard yet" as of 2026-12-31. euroCRIS says the classic CERIF model
+  (latest release 1.6.1) is not being further developed and that it is focusing on
+  CERIF-Core, which it also calls CERIF 2.0.
 relations:
   - predicate: governed-by
     target: eurocris
@@ -31,9 +32,12 @@ relations:
         accessed: 2026-11-13
 sources:
   - url: https://eurocris.org/services/main-features-cerif
-    accessed: 2026-09-04
+    accessed: 2026-12-31
+  - url: https://github.com/EuroCRIS/CERIF-DataModel
+    accessed: 2026-12-31
+    note: "Status in the README: the classic CERIF model is not being further developed; the focus is on CERIF 2.0 (CERIF-Core)."
   - url: https://github.com/EuroCRIS/CERIF-Core
-    accessed: 2026-09-04
+    accessed: 2026-12-31
     note: "CERIF-Core status: experimental, not approved as the official standard."
   - url: https://interoperable-europe.ec.europa.eu/collection/eu-semantic-interoperability-catalogue/solution/common-european-research-information-format
     accessed: 2026-11-12
