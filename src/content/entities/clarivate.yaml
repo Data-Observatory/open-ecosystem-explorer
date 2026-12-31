@@ -27,7 +27,9 @@ relations:
       - url: https://www.wikidata.org/wiki/Q27991358#P463
         accessed: 2026-11-13
 sources:
-  - url: https://clarivate.com/products/scientific-and-academic-research/research-funding-and-analytics/converis/
-    accessed: 2026-09-04
-    note: Converis product page, live. No end-of-life announcement found for
-      Converis; Esploro came via the 2021 ProQuest/Ex Libris acquisition.
+  - url: https://clarivate.com/academia-government/ko/scientific-and-academic-research/research-funding-analytics/converis/
+    accessed: 2026-12-31
+    note: Presents Converis as a Clarivate product. The English address now redirects to a general page.
+  - url: https://clarivate.com/academia-government/scientific-and-academic-research/research-funding-analytics/esploro-research-portal/
+    accessed: 2026-12-31
+    note: Presents Esploro as a Clarivate product.
