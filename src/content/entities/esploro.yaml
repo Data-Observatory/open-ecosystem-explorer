@@ -2,7 +2,7 @@ type: cris
 name: Esploro
 aka:
   - Esploro (Ex Libris)
-url: https://clarivate.com/products/scientific-and-academic-research/research-funding-and-analytics/esploro/
+url: https://clarivate.com/academia-government/scientific-and-academic-research/research-funding-analytics/esploro-research-portal/
 status: active
 governance: commercial
 codebase: proprietary
@@ -41,6 +41,6 @@ relations:
         accessed: 2026-12-31
         note: "January 2021 release: ROR ID support for organisation units."
 sources:
-  - url: https://clarivate.com/products/scientific-and-academic-research/research-funding-and-analytics/esploro/
-    accessed: 2026-11-15
-    note: The page that exlibrisgroup.com links to for Esploro. It refuses scripts, so its text was not re-read; the earlier Ex Libris page is gone.
+  - url: https://clarivate.com/academia-government/scientific-and-academic-research/research-funding-analytics/esploro-research-portal/
+    accessed: 2026-12-31
+    note: Clarivate's product page, read in a browser. Says that Esploro includes an institutional repository.
