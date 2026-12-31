@@ -10,6 +10,7 @@ policyKind: law
 jurisdiction:
 - cl
 bindingness: binding
+effectiveDate: 2027-10-15
 prominence: extended
 tags:
 - region:chile
@@ -45,3 +46,7 @@ sources:
   accessed: *id001
   note: Ley 21.719, published 13 December 2024; text read through LeyChile. Definitions of personal data,
     anonymisation and pseudonymisation; the right to object; the transitional article on entry into force.
+- url: https://www.bcn.cl/leychile/navegar?idNorma=1230520
+  accessed: 2026-12-31
+  note: Ley 21.855, published 23 November 2026; read in a browser. Its single article, no. 2, sets 15 October 2027
+    as the date of entry into force. The LeyChile text of Ley 21.719 shows the same date.
