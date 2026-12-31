@@ -23,7 +23,8 @@ tags:
 lastReviewed: 2026-11-12
 note: OpenAIRE's software components (e.g. the OpenAIRE Guidelines validator,
   the research graph tooling) are published as open source across several
-  repositories; not tracked here under a single package-level SPDX id.
+  repositories; not tracked here under a single package-level licence
+  identifier.
 relations:
   - predicate: indexes
     target: zenodo

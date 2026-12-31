@@ -19,7 +19,8 @@ tags:
   - openness:bulk-downloadable
 lastReviewed: 2026-09-04
 note: CORE's software components are published as open source across several
-  repositories on GitHub; not tracked here under a single package-level SPDX id.
+  repositories on GitHub; not tracked here under a single package-level
+  licence identifier.
 relations:
   - predicate: operated-by
     target: open-university
