@@ -15,7 +15,7 @@ identifiers:
 tags:
   - function:deposit
   - theme:vertical-integration
-lastReviewed: 2026-09-04
+lastReviewed: 2026-12-31
 note: Hosted institutional-repository platform.
   Built and operated by bepress (Berkeley Electronic Press), a company acquired
   by Elsevier in 2017 and run as a wholly owned business unit.
@@ -37,3 +37,9 @@ sources:
   - url: https://www.elsevier.com/products/digital-commons
     accessed: 2026-11-15
     note: Elsevier's own page for Digital Commons; bepress.com now redirects here.
+  - url: https://www.elsevier.com/products/pure
+    accessed: 2026-12-31
+    note: Elsevier's own product page for Pure.
+  - url: https://www.elsevier.com/products/interfolio
+    accessed: 2026-12-31
+    note: Elsevier's own product page for Interfolio.
