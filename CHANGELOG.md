@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Modelling and wording decisions (2026-12-31)
+
+- Spanish relation labels no longer agree in gender with the entry they follow: "con operación de" instead of "operado por", "bajo la gobernanza de" instead of "gobernado por", and so on for 13 labels, in the forms a native speaker proposed (issue #19). "del que dependen", which had the same problem, is now "como base de". The connection issue form uses the same words, and a unit test rejects participles.
+- New entry: Chile's Ministry of Finance, whose Secretaría de Gobierno Digital is behind datos.gob.cl, now linked with `operated-by` (issue #25). CodeMeta and the Citation File Format say in a note why no governing body is recorded; five notes no longer trigger a false name-mention warning. Validate: 191 entities, 392 edges, 0 errors, 93 warnings.
+- Disciplines stay at the six broad OECD FORD fields, and two labels now match the Frascati Manual 2015: "Agricultural and veterinary sciences" and "Humanities and the arts" (issue #30).
+- Written down in `specs.md` A.1, with no change to the graph: arXiv is a publishing platform (issue #21); Sherpa Romeo stays as a superseded entry (issue #22); when a set of principles is a `standard`, which keeps FAIR4RS and the Open Definition as they are (issue #58). FAIR stays one step away from the starting view (issue #57), and the heading "Qué es" / "What it is" stays (issue #59).
+- The closed-governance question cited a Digital Science press release under the title of another document; the title is corrected (issue #26, which stays open).
+
 ### Unverified claims checked against primary sources (2026-12-31)
 
 - LA Referencia: nine member countries (it said eleven plus Spain), as named on its own site, and a dated record count from its own catalogue (issue #13). Its relation to RedCLARA now cites the management agreement of December 2018 (#17).
