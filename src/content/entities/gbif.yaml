@@ -22,7 +22,7 @@ tags:
 lastReviewed: 2026-09-04
 note: Core services (occurrence API, IPT, pipelines) are published open source
   across several repositories; not tracked here under a single package-level
-  SPDX id.
+  licence identifier.
 relations:
   - predicate: depends-on
     target: datacite

@@ -182,16 +182,6 @@ Labels: `modelling`, `unverified`
 
 Resolved on 2026-12-31. ILDA is now an entity. Its own page gives the legal form (international civil association registered in Uruguay) and `globaldatabarometer.org` names it as a host of the Global Data Barometer. The founding year is still not stated clearly, so `since` is left out. The Carpentries stays out (training, not infrastructure).
 
-### 3.7 I33 and I34 warnings added by the scope expansion
-
-Issue: #25
-
-Labels: `modelling`, `content`
-
-`codemeta`, `citation-file-format` and `datos-gob-cl` have no governing or developing organisation entity (I33): the CodeMeta community and the CFF supporters are not organisations in the graph, and there is no entity for Chile's Ministerio de Hacienda. Separately, I34 now flags existing notes that name SPDX or Creative Commons (`core`, `gbif`, `openaire`, `zenodo`, `wikidata`) because those entities now exist.
-
-To do: add a Ministerio de Hacienda organisation if it is in scope; reword the SPDX notes (for example "licence identifier") or accept the heuristic warnings.
-
 ---
 
 ## 4. Deferred work

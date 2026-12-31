@@ -10,6 +10,7 @@ tags:
   - region:global
   - openness:open-source
 lastReviewed: 2026-11-13
+note: No governing or developing body is recorded. The project says its own community oversees development, and that community is not an organisation of its own.
 relations:
   - predicate: depends-on
     target: schema-org
