@@ -3,7 +3,9 @@ summary: 'EOSC es la nube europea de ciencia abierta: una infraestructura federa
   investigación.'
 shortName: EOSC
 relationNotes:
+  governed-by@eosc-association: Entidad legal creada para gobernar EOSC; representa a la comunidad científica en la gobernanza tripartita.
+  governed-by@european-commission: Representa a la UE en la gobernanza tripartita, con la EOSC Association y el EOSC Steering Board.
   interoperates-with@openaire: OpenAIRE es proveedor central de servicios de
     descubrimiento y catálogo de recursos para el Nodo UE de EOSC.
 body: |-
-  El European Open Science Cloud (EOSC) es la infraestructura federada de la Unión Europea, gobernada por la EOSC Association.
+  El European Open Science Cloud (EOSC) es la infraestructura federada de la Unión Europea. La coordinan tres partes: la Comisión Europea, la EOSC Association, que representa a la comunidad científica, y el EOSC Steering Board, que representa a los Estados miembros y países asociados.

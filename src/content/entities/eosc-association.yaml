@@ -1,0 +1,25 @@
+type: organization
+name: EOSC Association
+aka:
+  - EOSC-A
+url: https://eosc.eu/eosc-association
+status: active
+since: 2020-07-29
+governance: nonprofit
+orgKind: nonprofit
+country: BE
+prominence: detail
+identifiers:
+  ror: 03sj9b840
+  wikidata: Q125499293
+tags:
+  - region:europe
+lastReviewed: 2026-12-31
+relations: []
+sources:
+  - url: https://eosc.eu/eosc-association
+    accessed: 2026-12-31
+    note: Legal entity established to govern EOSC, formed on 29 July 2020 with four founding members; 250 members and observers.
+  - url: https://ror.org/03sj9b840
+    accessed: 2026-12-31
+    note: Type (nonprofit), country (Belgium) and identifiers, read through the ROR API.
