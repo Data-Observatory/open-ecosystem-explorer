@@ -3,7 +3,7 @@ summary: arXiv es un servidor en línea donde investigadores de física, matemá
 relationNotes:
   member-of@datacite: 'Miembro directo de DataCite.'
   funded-by@cornell: Uno de varios financiadores hasta junio de 2026, junto a la Simons Foundation y un consorcio de instituciones miembro.
-  implements@oai-pmh: arXiv expone sus metadatos mediante OAI-PMH. Las afirmaciones de que fue un implementador temprano o de que el protocolo surgió de sus necesidades de cosecha no están verificadas aquí.
+  implements@oai-pmh: arXiv expone los metadatos de todos sus envíos mediante OAI-PMH. Lo implementó desde el inicio, pues en febrero de 2000 ya cumplía la Convención de Santa Fe, antecesora del protocolo.
   related-to@preprint: Servidor que aloja preprints; es una plataforma, no un preprint.
 body: |-
   arXiv es un servidor de preprints cuyos envíos pasan por un proceso de moderación pero no por revisión por pares. Estuvo alojado en Cornell University durante 25 años; desde el 1 de julio de 2026 es una organización independiente, arXiv, Inc., una corporación sin fines de lucro de Delaware gobernada por una junta directiva propia (8 miembros iniciales, hasta 4 más), con Cornell y la Simons Foundation como miembros fundadores.
