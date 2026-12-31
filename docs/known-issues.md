@@ -194,7 +194,9 @@ Labels: `deferred`
 
 Decided 2026-11-12 (`specs.md` section 12, Q12, partly open): the critical views `vertical-integration`, `cost-of-exit`, `open-content-closed-governance` and `index-coverage` stay out of the newcomer path: they are not linked from the home page or the map, only from the Preguntas page (`/{loc}/views/`), under the guided stories. To be revisited once the concept layer and glossary have been in use, as an expert-mode section of the map.
 
-To do: decide whether the views also get an expert-mode link on the map, and re-check the views' queries against the current graph.
+Queries re-checked against the graph on 2026-12-31: all four resolve. `open-content-closed-governance` returns one entry (Figshare), `index-coverage` seven indexes, `vertical-integration` twelve `owned-by` relations, `cost-of-exit` its six curated entries. One text goes further than the graph: `vertical-integration` says Elsevier, Clarivate and Digital Science each own an index, an institutional system and a repository, but Clarivate has no repository here (Web of Science is an index; Converis and Esploro are both typed `cris`).
+
+To do: decide whether the views also get an expert-mode link on the map, and either source a Clarivate repository or reword that sentence.
 
 ---
 
