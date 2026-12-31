@@ -1,7 +1,7 @@
 summary: OpenAlex es un catálogo abierto y gratuito de publicaciones científicas y
   sus enlaces de citas, que cualquiera puede descargar completo.
 relationNotes:
-  operated-by@ourresearch: Construida y mantenida por OurResearch, organización sin fines de lucro.
+  operated-by@ourresearch: Construido y mantenido por la organización sin fines de lucro antes llamada OurResearch, legalmente Impactstory, Inc.
   interoperates-with@opencitations: OpenAlex incorpora los datos abiertos de citas
     de OpenCitations como una de sus fuentes.
   interoperates-with@wikidata: Se cruzan referencias vía WikiCite; OpenAlex
@@ -10,4 +10,4 @@ relationNotes:
   indexes@arxiv: OpenAlex cosecha e indexa preprints de arXiv.
   related-to@citation-index: Catálogo abierto de obras que incluye enlaces de citas.
 body: |-
-  OpenAlex es gratuito, descargable en su totalidad y auditable. Lo construye y mantiene OurResearch, una organización sin fines de lucro, e incorpora datos abiertos de otras fuentes como OpenCitations y Wikidata.
+  OpenAlex es gratuito, descargable en su totalidad y auditable. Lo construye y mantiene una organización sin fines de lucro que hasta 2025 se llamaba OurResearch, e incorpora datos abiertos de otras fuentes como OpenCitations y Wikidata.

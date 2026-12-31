@@ -1,6 +1,9 @@
 type: organization
-name: OurResearch
-url: https://ourresearch.org/
+name: Impactstory, Inc.
+aka:
+  - OurResearch
+  - Our Research
+url: https://blog.openalex.org/were-now-openalex/
 status: active
 governance: nonprofit
 orgKind: nonprofit
@@ -13,8 +16,16 @@ identifiers:
 tags:
   - region:north-america
   - openness:open-governance
-lastReviewed: 2026-09-04
+lastReviewed: 2026-12-31
+note: The nonprofit behind OpenAlex, Unpaywall and Unsub. It used the name OurResearch
+  until 29 September 2025 and now presents itself as OpenAlex. Its legal name has
+  always been Impactstory, Inc., which is used here to tell the organisation from the
+  OpenAlex index. ourresearch.org redirects to openalex.org.
 relations: []
 sources:
-  - url: https://ourresearch.org/
-    accessed: 2026-09-04
+  - url: https://blog.openalex.org/were-now-openalex/
+    accessed: 2026-12-31
+    note: "Announcement of 29 September 2025: OurResearch becomes OpenAlex; the official name has always been Impactstory, Inc."
+  - url: https://blog.openalex.org/recommitting-to-the-principles-of-open-scholarly-infrastructure-posi/
+    accessed: 2026-12-31
+    note: OpenAlex describes itself as a mission-driven nonprofit and a 501(c)(3), with a governing board (30 March 2026).
