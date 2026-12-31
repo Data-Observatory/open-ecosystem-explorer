@@ -1,4 +1,4 @@
-summary: Federated network of eleven Latin American countries plus Spain, which aggregates articles and theses (not research data).
+summary: Federated network of eight Latin American countries plus Spain, which aggregates articles and theses (not research data).
 relationNotes:
   member-of@coar: 'Listed on COAR''s members page as a network with its own associated members.'
   interoperates-with@openaire: Harvests from national nodes under the OpenAIRE guidelines since 2016.
@@ -6,4 +6,4 @@ relationNotes:
   related-to@research-repository: 'A federated network that aggregates records from institutional repositories.'
 localNote: In Chile, ANID is one of the institutions affiliated with LA Referencia.
 body: |-
-  LA Referencia brings together more than five million metadata records. It is funded mainly by annual contributions from member countries and interoperates with OpenAIRE.
+  LA Referencia had more than 6.7 million metadata records in its catalogue in December 2026. Its member countries are Argentina, Brazil, Chile, Costa Rica, Ecuador, Panama, Peru, Uruguay and Spain. It is funded mainly by annual contributions from member countries and interoperates with OpenAIRE.

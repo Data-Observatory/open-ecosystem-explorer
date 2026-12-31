@@ -45,8 +45,8 @@ steps:
     edges:
       - { source: la-referencia, predicate: indexes, target: scielo }
     text:
-      es: LA Referencia reúne artículos y tesis de repositorios de once países latinoamericanos y España, e indexa las colecciones de SciELO.
-      en: LA Referencia gathers articles and theses from repositories in eleven Latin American countries and Spain, and indexes SciELO's collections.
+      es: LA Referencia reúne artículos y tesis de repositorios de ocho países latinoamericanos y España, e indexa las colecciones de SciELO.
+      en: LA Referencia gathers articles and theses from repositories in eight Latin American countries and Spain, and indexes SciELO's collections.
   - focus: espacio-ciencia
     reveal: [anid]
     edges:

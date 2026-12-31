@@ -15,11 +15,12 @@ memberCountries:
   - AR
   - BR
   - CL
-  - CO
-  - MX
+  - CR
+  - EC
+  - ES
+  - PA
   - PE
   - UY
-  - ES
 geography:
   - latam
 prominence: core
@@ -30,10 +31,11 @@ tags:
   - function:aggregation
   - region:latam
   - openness:open-governance
-lastReviewed: 2026-11-12
-note: Federated network of eleven Latin American countries plus Spain, funded by
-  member-country contributions [M§6] — no single funding organisation to cite as
-  a `funded-by` target.
+lastReviewed: 2026-12-31
+note: Federated network of nine member countries (eight in Latin America, plus Spain)
+  as listed on its own site on 2026-12-31, funded by member-country contributions —
+  no single funding organisation to cite as a `funded-by` target. Its catalogue also
+  holds records from countries that are not on that list.
 relations:
   - predicate: interoperates-with
     target: openaire
@@ -76,7 +78,16 @@ relations:
 sources:
   - url: https://infrafinder.investinopen.org/solutions/la-referencia
     accessed: 2026-11-12
-    note: More than 5 million records; ANID (Chile) listed under current affiliations; funded mainly by annual member-country contributions.
+    note: ANID (Chile) listed under current affiliations; funded mainly by annual member-country contributions.
+  - url: https://www.lareferencia.info/en/about/who-we-are
+    accessed: 2026-12-31
+    note: Names nine active members - Argentina, Brazil, Chile, Costa Rica, Ecuador, Spain, Panama, Peru and Uruguay.
+  - url: https://www.lareferencia.info/en/members/
+    accessed: 2026-12-31
+    note: Member countries page, with the same nine countries and their national nodes.
+  - url: https://buscador.lareferencia.info/Search/Results?type=AllFields
+    accessed: 2026-12-31
+    note: An empty search in its own catalogue returned 6,715,411 records.
   - url: https://www.lareferencia.info/
     accessed: 2026-09-04
     note: Site historically also served over http://; canonical https homepage cited
