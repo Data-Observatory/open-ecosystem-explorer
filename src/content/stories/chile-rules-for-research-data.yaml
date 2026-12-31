@@ -89,9 +89,9 @@ steps:
     predicate: related-to
     target: personal-data
   text:
-    es: Los datos de investigación sobre personas también se rigen por la Ley 21.719. Define dato personal,
-      y su derecho de oposición no rige para investigación que requiera una función pública.
-    en: Research data about people also fall under Law 21.719. It defines personal data, and its right
+    es: Desde octubre de 2027, la Ley 21.719 rige los datos de investigación sobre personas. Define dato
+      personal, y su derecho de oposición no cubre investigación que requiera una función pública.
+    en: Research data about people fall under Law 21.719 from 15 October 2027. It defines personal data, and its right
       to object does not apply to research a public function needs.
 - focus: anonymisation
   reveal:
