@@ -82,7 +82,7 @@ The memo's practical rule [M§1] — *"cuando alguien mencione un nombre nuevo, 
 | Schema validation | Zod + custom graph invariants (`src/lib/invariants/`) | 3.x |
 | Map and graph pictures | Svelte-native SVG (`src/lib/explorer/`, §7.0); positions from a hand composition, a ring, and the build-time `src/generated/graph-layout.json` | none |
 | Styling | Tailwind CSS 4, self-hosted Inter and Space Grotesk | 4.x |
-| UI strings | Paraglide (`messages/<locale>.json`, URL strategy) | 2.x |
+| UI strings | Paraglide (`messages/<locale>.json`, URL strategy) | 3.x |
 | Tests | Vitest (unit and invariants), Playwright + axe-core (e2e and accessibility) | — |
 | Runtime | Node 22 LTS, npm; static output in `build/`; AWS S3 + CloudFront (`infra/`), domain `oee.dataobservatory.net` (Q7) | — |
 
