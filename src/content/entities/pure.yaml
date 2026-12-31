@@ -21,6 +21,26 @@ relations:
     note: Pure imports publication metadata directly from Web of Science.
   - predicate: is-a
     target: cris
+  - predicate: depends-on
+    target: orcid
+    note: "Synchronises with ORCID records: reads works and writes employment, works and other data."
+    verified:
+      date: 2026-12-31
+      url: https://info.orcid.org/vendors-and-service-providers/orcid-certified-service-providers-list/
+    sources:
+      - url: https://info.orcid.org/vendors-and-service-providers/orcid-certified-service-providers-list/
+        accessed: 2026-12-31
+        note: "ORCID's list of certified service providers: what Pure reads from and writes to ORCID."
+  - predicate: depends-on
+    target: ror
+    note: Uses the ROR ID of the organisation when it exports affiliations to ORCID.
+    verified:
+      date: 2026-12-31
+      url: https://pure.helpjuice.com/import-sources/using-ror-id-vs-using-ringgold-id
+    sources:
+      - url: https://pure.helpjuice.com/import-sources/using-ror-id-vs-using-ringgold-id
+        accessed: 2026-12-31
+        note: "Pure help centre: ROR ID is the source ID in the ORCID integration since Pure 5.27.2."
 sources:
   - url: https://www.elsevier.com/products/pure
     accessed: 2026-09-04

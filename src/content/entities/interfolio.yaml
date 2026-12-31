@@ -15,6 +15,16 @@ note: Faculty information, review and tenure system; acquired by Elsevier in 202
 relations:
   - predicate: owned-by
     target: elsevier
+  - predicate: depends-on
+    target: orcid
+    note: Faculty Activity Reporting imports data from the ORCID record that a faculty member connects.
+    verified:
+      date: 2026-12-31
+      url: https://product-help.interfolio.com/orcid-integration
+    sources:
+      - url: https://product-help.interfolio.com/orcid-integration
+        accessed: 2026-12-31
+        note: "Interfolio help: Integrate ORCID."
 sources:
   - url: https://www.interfolio.com/
     accessed: 2026-12-31

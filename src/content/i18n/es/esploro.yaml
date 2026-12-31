@@ -1,4 +1,7 @@
 summary: Esploro es un sistema comercial de información de investigación (CRIS) creado
   por Ex Libris y hoy propiedad de Clarivate.
+relationNotes:
+  depends-on@orcid: "Obtiene obras de los registros ORCID y les envía obras, subvenciones y empleo."
+  depends-on@ror: "Guarda ROR ID de las unidades organizativas y los envía a DataCite con los metadatos de las obras."
 body: |-
   Esploro llegó a Clarivate junto con la adquisición de ProQuest en 2021, sumando un tercer producto (junto a Web of Science y Converis) bajo la misma matriz.

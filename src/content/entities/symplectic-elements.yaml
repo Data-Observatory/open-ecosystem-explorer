@@ -15,6 +15,26 @@ relations:
     target: digital-science
   - predicate: is-a
     target: cris
+  - predicate: depends-on
+    target: orcid
+    note: Reads identifiers of works from connected ORCID records and can write works to them.
+    verified:
+      date: 2026-12-31
+      url: https://support.symplectic.co.uk/en/articles/11312577
+    sources:
+      - url: https://support.symplectic.co.uk/en/articles/11312577
+        accessed: 2026-12-31
+        note: "Symplectic support: ORCID FAQ."
+  - predicate: depends-on
+    target: ror
+    note: Enriches its external organisation records with ROR data, refreshed about every 30 days.
+    verified:
+      date: 2026-12-31
+      url: https://support.symplectic.co.uk/en/articles/11321281
+    sources:
+      - url: https://support.symplectic.co.uk/en/articles/11321281
+        accessed: 2026-12-31
+        note: "Release notes of Elements 6.23: synchronisation with ROR."
 sources:
   - url: https://www.digital-science.com/press-releases/digital-science-appoints-stephen-leicht-as-ceo/
     accessed: 2026-09-03
