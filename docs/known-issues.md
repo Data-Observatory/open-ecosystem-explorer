@@ -106,9 +106,7 @@ Issue: #13
 
 Labels: `unverified`, `content`, `i18n`
 
-Appears in `src/content/entities/la-referencia.yaml` (`note`; `memberCountries` lists AR, BR, CL, CO, MX, PE, UY, ES, which is eight codes, not twelve), `src/content/i18n/en/la-referencia.yaml` (summary: "eleven Latin American countries plus Spain"; body: "more than five million metadata records") and the ES file. The record count is attributed in the entity sources to the InfraFinder listing; the country count has no stated source (the note cites the memo, `[M§6]`).
-
-To do: check the current member list on `lareferencia.info`, reconcile `memberCountries` with the prose, and re-date the record count or replace it with a range or "millions of records" if it cannot be sourced.
+Resolved on 2026-12-31. `lareferencia.info` names nine active members (Argentina, Brazil, Chile, Costa Rica, Ecuador, Spain, Panama, Peru, Uruguay); the facts, the prose and the Latin America story now say so. The record count is the one its own catalogue shows, with its date.
 
 ### 2.2 Digital Commons "sits alongside Pure and Interfolio under the same parent"
 
@@ -116,9 +114,7 @@ Issue: #14
 
 Labels: `unverified`, `content`
 
-`src/content/i18n/en/digital-commons.yaml` (and ES) says Digital Commons sits alongside Pure and Interfolio under the same parent. specs.md A.4 records that Elsevier owns bepress/Digital Commons (2017) and Interfolio (2022) and Pure; the entity file itself only sources the bepress acquisition (Scholarly Kitchen 2017) and Wikipedia.
-
-To do: add a first-party or trade-press source for Interfolio's current ownership and for Pure being an Elsevier product, or reword to what the entity sources support.
+Resolved on 2026-12-31. Elsevier's own product pages for Pure and Interfolio are cited, and the sentence says only that both are Elsevier products.
 
 ### 2.3 Zenodo CoreTrustSeal status
 
@@ -126,9 +122,7 @@ Issue: #15
 
 Labels: `unverified`, `content`
 
-`zenodo.yaml` carries no `certifications` field and no `certified-by` edge, so the graph currently makes no claim. The memo and commentary may suggest a certification status that has not been checked.
-
-To do: check the CoreTrustSeal assessed-repositories list (and Zenodo's own statements) and either add `certifications: [coretrustseal]` plus a `certified-by: coretrustseal` edge with a source, or record in a note that none was found.
+Resolved on 2026-12-31. Zenodo is neither in the register of current certificates (`amt.coretrustseal.org/certificates`) nor in the archive of past ones (`dataverse.nl/dataverse/coretrustseal`, 353 datasets). The graph makes no claim, and the entity `note` records the check. The register's page needs JavaScript: read it in a browser.
 
 ### 2.4 arXiv as an early OAI-PMH implementer
 
@@ -136,9 +130,7 @@ Issue: #16
 
 Labels: `unverified`
 
-`arxiv.yaml` (`implements: oai-pmh`) and the EN/ES prose state that arXiv exposes its metadata through OAI-PMH and that claims it was an early implementer, or that the protocol grew out of its harvesting needs, are unverified. The edge itself is sourced only by the general arXiv pages.
-
-To do: find the arXiv OAI-PMH documentation page for the edge, and either source or drop the early-implementer discussion (the Open Archives Initiative history pages are the likely primary source).
+Resolved on 2026-12-31. The edge cites arXiv's OAI-PMH page and Warner (2001), `arXiv:cs/0101027`: arXiv took part in the Open Archives Initiative from 1999 and complied with the Santa Fe Convention in February 2000. The claim that the protocol grew out of arXiv's harvesting needs has no source and is dropped.
 
 ### 2.5 RedCLARA and LA Referencia arrangement
 
@@ -146,9 +138,7 @@ Issue: #17
 
 Labels: `unverified`, `content`
 
-`la-referencia.yaml` has `operated-by: redclara` with the note "Runs on technical/organisational agreements with RedCLARA's regional network (not confirmed by a first-party source)"; `verified.url` is `https://redclara.net/en/somos`. The `redclara` prose says the exact arrangement is not documented in the cited sources.
-
-To do: find a first-party statement of the arrangement (agreement, project page, governance document) or downgrade the edge (`confidence: reported`, or a `related-to`/collaboration wording) and tell readers it is unconfirmed.
+Resolved on 2026-12-31. LA Referencia's page of alliances describes the Cooperation and Management Agreement signed on 4 December 2018 (administrative, financial and technological support, and legal representation). `operated-by` stays, with that source.
 
 ### 2.6 IS4OA / DOAJ transition status
 
@@ -156,9 +146,11 @@ Issue: #18
 
 Labels: `unverified`
 
-`doaj.yaml` has an `operated-by: is4oa` edge with `until: "2026"` and the note "per doaj.org/about it operates until mid-2026 (transition end); closure unconfirmed at 2026-11-12". Sources: `https://doaj.org/about/` and the March 2025 DOAJ blog post on the move to the DOAJ Foundation.
+`doaj.yaml` has an `operated-by: is4oa` edge with `until: "2026"`. The end of the transition is still not announced.
 
-To do: confirm whether the IS4OA transition has ended and with what date, then set `until` to a full date (`YYYY-MM`), and check `is4oa.yaml`'s own status.
+Checked on 2026-12-31: `https://doaj.org/about/` still says IS4OA "will continue to operate until mid-2026"; neither the DOAJ blog nor `is4oa.org` has a completion notice; the UK company register (no. 08307499) shows the company as active, with a confirmation statement of 26 November 2026; its accounts to 30 November 2025 still describe it as operating DOAJ.
+
+To do: when DOAJ or the register gives an end date, set `until` to it (`YYYY-MM`) and update the status of `is4oa.yaml`.
 
 ---
 
@@ -180,9 +172,7 @@ Issue: #20
 
 Labels: `modelling`, `unverified`
 
-The only `member-of: coara` edge in the graph is from `openaire` (verified against the CoARA membership page). Crossref and DataCite are plausible signatories of the Agreement on Reforming Research Assessment but no `member-of` edge exists and the graph makes no claim.
-
-To do: check the CoARA signatories page for Crossref and DataCite, and add sourced `member-of: coara` edges if listed (checking I-rules on `member-of` domain and range first).
+Resolved on 2026-12-31. Neither is listed among the 998 signatories of the Agreement published on `coara.org`, nor on the coalition's membership page (both read in full; OpenAIRE is in both). No edge is added.
 
 ### 3.3 arXiv layer
 
@@ -220,9 +210,7 @@ Issue: #24
 
 Labels: `modelling`, `unverified`
 
-The Latin American Open Data Initiative (ILDA, Uruguay) was drafted as an entity and then dropped: its legal form, founding year and the regional Barometer could not be confirmed on a readable first-party page, and it would have had one outgoing edge. The Carpentries was also left out (training, not infrastructure). arXiv-type items are not affected by this decision.
-
-To do: revisit if a Latin American open-data actor is wanted; re-check `ilda.la` for legal form, founding year and the Barometer first.
+Resolved on 2026-12-31. ILDA is now an entity. Its own page gives the legal form (international civil association registered in Uruguay) and `globaldatabarometer.org` names it as a host of the Global Data Barometer. The founding year is still not stated clearly, so `since` is left out. The Carpentries stays out (training, not infrastructure).
 
 ### 3.7 I33 and I34 warnings added by the scope expansion
 
