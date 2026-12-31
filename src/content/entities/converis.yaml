@@ -37,4 +37,8 @@ relations:
         note: "ORCID's page on CRIS systems, undated and written for Converis 5.10.5 or higher."
 sources:
   - url: https://clarivate.com/products/scientific-and-academic-research/research-funding-and-analytics/converis/
-    accessed: 2026-09-04
+    accessed: 2026-12-31
+    note: Read in a browser. The address now redirects to a general page on research funding and analytics that does not name Converis.
+  - url: https://clarivate.com/academia-government/ko/scientific-and-academic-research/research-funding-analytics/converis/
+    accessed: 2026-12-31
+    note: The Korean version of the product page still presents Converis, with no retirement notice.
