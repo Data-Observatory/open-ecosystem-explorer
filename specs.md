@@ -756,6 +756,8 @@ Canonical direction is subject → object, subject being the entity described (C
 
 **Signatory convention (owner decision, 2026-11-13).** Signing or supporting a declaration or initiative is not membership. The signatories and supporters of a declaration (DORA, the Barcelona Declaration, and the like) are recorded with `endorsed-by`, authored on the declaration as subject (`barcelona-declaration endorsed-by crossref`; the derived inverse reads "Crossref endorses the Barcelona Declaration"). `member-of` is reserved for genuine organisational membership (CoARA, RDA, COAR, W3C, DataCite, the International DOI Foundation, ...), and is never used to point at a declaration. Where a source distinguishes signatories from supporters, say so in the edge `note` (both are `endorsed-by`). A test (`tests/unit/graph/relation-conventions.test.ts`) fails if a `member-of` edge targets a `coalition` with `coalitionKind: declaration`.
 
+**Spanish labels.** The entity page, the map card and the question pages put the label between two names ("A *label* B"), so a Spanish label never agrees in gender with A: it is a verb ("emite", "es propiedad de") or, where English has a participle, a noun phrase ("con operación de", "bajo la gobernanza de"), never "operado por". Noun phrases carry no tense, so they also fit relations that have ended (`until`). `tests/unit/graph/predicate-labels.test.ts` checks it.
+
 **Display families (`family:` in `predicates.yaml`, labels in `vocab/predicate-families.yaml`, I35).** Metadata only — the fine-grained predicate stays authoritative and is shown on hover / in expert mode. Five families:
 
 | Family (`id`) | ES / EN label | Predicates |

@@ -156,16 +156,6 @@ To do: when DOAJ or the register gives an end date, set `until` to it (`YYYY-MM`
 
 ## 3. Modelling debts
 
-### 3.1 Gendered Spanish participle predicate labels need neutral forms
-
-Issue: #19
-
-Labels: `modelling`, `i18n`
-
-`src/content/vocab/predicates.yaml` has Spanish labels that inflect for grammatical gender: `gobernado por`, `operado por`, `desarrollado por`, `financiado por`, `certificado por`, and also `respaldado por`, `indexado por`, `implementado por`, `cumplido por`, `emitido por`, `reemplazado por`, `exigido por`, `sujeto a`. They are shown next to any subject (an organisation, a policy, a standard, a concept), so the masculine form is inaccurate for feminine subjects ("la política ... gobernado por").
-
-To do: choose neutral forms (for example nominal or impersonal phrasing such as "gobernanza a cargo de", "operación a cargo de", "desarrollo a cargo de", "financiación de", "certificación de", or phrasing by predicate family) and check them against all sentence templates (entity page, map card, Mermaid labels, story text). Update `specs.md` A.2 and the tests that assert labels.
-
 ### 3.2 Crossref and DataCite as CoARA members
 
 Issue: #20
