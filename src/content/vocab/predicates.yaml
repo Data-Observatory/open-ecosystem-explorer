@@ -5,13 +5,15 @@
 # is display metadata only. `pending: true` exempts a predicate from I12 (>=1 edge)
 # until its first edge is authored.
 # Labels are read as the sentence "<subject> <label> <object>" (inverseLabel:
-# "<object> <inverseLabel> <subject>"), so each one carries its own verb and,
-# in Spanish, avoids gendered forms where a neutral one exists ("es un tipo de",
-# not "es un/a").
+# "<object> <inverseLabel> <subject>"). In Spanish no label agrees in gender with
+# the entity before it: use a verb ("es propiedad de", "es un tipo de") or, where
+# English has a participle, "con" + noun + "de" ("con operación de", not "operado
+# por"). Those carry no tense, so they also fit relations that have ended.
+# tests/unit/graph/predicate-labels.test.ts rejects participles.
 issues:
   family: behind
   label: { es: emite, en: issues }
-  inverseLabel: { es: emitido por, en: issued by }
+  inverseLabel: { es: con emisión de, en: issued by }
   domain: [agency]
   range: [identifier]
   symmetric: false
@@ -22,7 +24,7 @@ issues:
 implements:
   family: builds-on
   label: { es: implementa, en: implements }
-  inverseLabel: { es: implementado por, en: implemented by }
+  inverseLabel: { es: con implementación de, en: implemented by }
   domain: [repository, cris, index, aggregator, publishing-platform, agency]
   range: [standard]
   symmetric: false
@@ -33,7 +35,7 @@ implements:
 complies-with:
   family: builds-on
   label: { es: cumple con, en: complies with }
-  inverseLabel: { es: cumplido por, en: complied with by }
+  inverseLabel: { es: con cumplimiento de, en: complied with by }
   domain: [identifier, agency, index, cris, repository, aggregator, publishing-platform, standard, community, coalition, policy, organization]
   range: [standard, policy]
   symmetric: false
@@ -44,7 +46,7 @@ complies-with:
 depends-on:
   family: builds-on
   label: { es: depende de, en: depends on }
-  inverseLabel: { es: del que dependen, en: depended on by }
+  inverseLabel: { es: como base de, en: depended on by }
   domain: [identifier, agency, index, cris, repository, aggregator, publishing-platform, standard]
   range: [standard, agency, identifier, repository]
   symmetric: false
@@ -85,7 +87,7 @@ owned-by:
 
 governed-by:
   family: behind
-  label: { es: gobernado por, en: governed by }
+  label: { es: bajo la gobernanza de, en: governed by }
   inverseLabel: { es: gobierna, en: governs }
   domain: [identifier, agency, index, cris, repository, aggregator, publishing-platform, standard, community, coalition, policy]
   # Range widened beyond A.2's literal [organization, community, coalition] to
@@ -102,7 +104,7 @@ governed-by:
 
 operated-by:
   family: behind
-  label: { es: operado por, en: operated by }
+  label: { es: con operación de, en: operated by }
   inverseLabel: { es: opera, en: operates }
   domain: [identifier, agency, index, cris, repository, aggregator, publishing-platform]
   # Range widened beyond A.2's literal [organization, community] to include
@@ -119,7 +121,7 @@ operated-by:
 
 developed-by:
   family: behind
-  label: { es: desarrollado por, en: developed by }
+  label: { es: con desarrollo de, en: developed by }
   inverseLabel: { es: desarrolla, en: develops }
   # Domain widened to include `index`: e.g. Wikidata's day-to-day development
   # is led by Wikimedia Deutschland, distinct from the Wikimedia Foundation's
@@ -137,7 +139,7 @@ developed-by:
 
 funded-by:
   family: behind
-  label: { es: financiado por, en: funded by }
+  label: { es: con financiación de, en: funded by }
   inverseLabel: { es: financia, en: funds }
   domain: [identifier, agency, index, cris, repository, aggregator, publishing-platform, standard, community, coalition, policy, organization]
   range: [organization, coalition]
@@ -185,7 +187,7 @@ part-of:
 supersedes:
   family: shapes
   label: { es: reemplaza a, en: supersedes }
-  inverseLabel: { es: reemplazado por, en: superseded by }
+  inverseLabel: { es: con reemplazo en, en: superseded by }
   domain: [identifier, agency, index, cris, repository, aggregator, publishing-platform, standard, community, coalition, policy, organization, concept]
   range: [identifier, agency, index, cris, repository, aggregator, publishing-platform, standard, community, coalition, policy, organization, concept]
   symmetric: false
@@ -207,7 +209,7 @@ profile-of:
 indexes:
   family: connects
   label: { es: indexa, en: indexes }
-  inverseLabel: { es: indexado por, en: indexed by }
+  inverseLabel: { es: con indexación en, en: indexed by }
   domain: [index, aggregator, publishing-platform]
   range: [repository, aggregator, index, publishing-platform]
   symmetric: false
@@ -217,7 +219,7 @@ indexes:
 
 certified-by:
   family: builds-on
-  label: { es: certificado por, en: certified by }
+  label: { es: con certificación de, en: certified by }
   inverseLabel: { es: certifica, en: certifies }
   domain: [repository, aggregator, publishing-platform]
   range: [organization, community, standard]
@@ -228,7 +230,7 @@ certified-by:
 
 endorsed-by:
   family: shapes
-  label: { es: respaldado por, en: endorsed by }
+  label: { es: con respaldo de, en: endorsed by }
   inverseLabel: { es: respalda, en: endorses }
   domain: [standard, policy, coalition]
   # Range widened to every type that can publicly sign or support: this is
@@ -248,7 +250,7 @@ endorsed-by:
 mandates:
   family: shapes
   label: { es: exige, en: mandates }
-  inverseLabel: { es: exigido por, en: mandated by }
+  inverseLabel: { es: como requisito de, en: mandated by }
   domain: [policy, coalition]
   range: [standard, identifier, policy]
   symmetric: false
@@ -259,7 +261,7 @@ mandates:
 applies-to:
   family: shapes
   label: { es: aplica a, en: applies to }
-  inverseLabel: { es: sujeto a, en: subject to }
+  inverseLabel: { es: con sujeción a, en: subject to }
   domain: [policy]
   range: [organization, repository, cris, aggregator, publishing-platform]
   symmetric: false

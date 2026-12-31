@@ -34,10 +34,10 @@ body:
         - is part of / es parte de
         - is a member of / es miembro de
         - owned by / es propiedad de
-        - governed by / gobernado por
-        - operated by / operado por
-        - developed by / desarrollado por
-        - funded by / financiado por
+        - governed by / bajo la gobernanza de
+        - operated by / con operación de
+        - developed by / con desarrollo de
+        - funded by / con financiación de
         - issues (an agency issues an identifier) / emite (una agencia emite un identificador)
         - implements (a standard) / implementa (un estándar)
         - complies with (a standard or policy) / cumple con (un estándar o política)
@@ -45,8 +45,8 @@ body:
         - is a profile of (a standard) / es un perfil de (un estándar)
         - interoperates with / interopera con
         - indexes / indexa
-        - certified by / certificado por
-        - endorsed by (signed or supported by) / respaldado por (firmado o apoyado por)
+        - certified by / con certificación de
+        - endorsed by (signed or supported by) / con respaldo de (con la firma o el apoyo de)
         - mandates (a policy requires) / exige (una política exige)
         - applies to (a policy covers) / aplica a (una política cubre)
         - supersedes (replaces) / reemplaza a
