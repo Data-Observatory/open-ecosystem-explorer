@@ -1,0 +1,35 @@
+type: organization
+name: ILDA
+aka:
+  - Iniciativa Latinoamericana por los Datos Abiertos
+  - Latin American Open Data Initiative
+url: https://ilda.la/
+status: active
+governance: nonprofit
+orgKind: nonprofit
+country: UY
+identifiers:
+  wikidata: Q126406639
+tags:
+  - region:latam
+lastReviewed: 2026-12-31
+note: No founding year is recorded. Its own page says it has been an international
+  organisation since 2018 and that it has coordinated events for more than ten years,
+  which does not settle when it was founded.
+relations:
+  - predicate: related-to
+    target: open-data
+    note: Promotes the ethical use of open data in Latin America.
+    sources:
+      - url: https://ilda.la/acerca-de/
+        accessed: 2026-12-31
+sources:
+  - url: https://ilda.la/acerca-de/
+    accessed: 2026-12-31
+    note: International civil association registered in Uruguay, with non-profit equivalency; an international organisation since 2018; coordinates Abrelatam/Condatos.
+  - url: https://ilda.la/datos-para-la-accion-democratica/global-data-barometer/
+    accessed: 2026-12-31
+    note: Takes part in managing the Global Data Barometer and is its regional hub for Latin America.
+  - url: https://globaldatabarometer.org/about-the-project/
+    accessed: 2026-12-31
+    note: The Global Data Barometer is a project hosted by D4D.net and ILDA.

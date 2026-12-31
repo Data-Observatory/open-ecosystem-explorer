@@ -23,6 +23,13 @@ relations:
     sources:
       - url: https://opendatacharter.org/
         accessed: 2026-11-13
+  - predicate: endorsed-by
+    target: ilda
+    note: Shown among the institutions that endorse the Charter's principles.
+    sources:
+      - url: https://opendatacharter.org/endorsing-institutions/
+        accessed: 2026-12-31
+        note: ILDA's logo, linked to its site, is on the Charter's page of endorsing institutions.
 sources:
   - url: https://opendatacharter.org/
     accessed: 2026-11-13
