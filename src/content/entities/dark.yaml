@@ -1,0 +1,39 @@
+type: identifier
+name: dARK
+aka:
+  - Decentralized Archival Resource Key
+url: https://www.dark-pid.net/
+status: active
+governance: community
+codebase: open-source
+identifies: object
+prominence: detail
+tags:
+  - function:identification
+  - region:latam
+lastReviewed: 2026-12-31
+note: Still a pilot. The project's site says the code is in constant evolution and testing,
+  and does not recommend production use for the moment; the initial project works at
+  IBICT in Brazil.
+relations:
+  - predicate: depends-on
+    target: ark
+    note: A decentralised implementation of ARK that assigns and resolves ARK identifiers.
+    verified:
+      date: 2026-12-31
+      url: https://www.dark-pid.net/
+  - predicate: funded-by
+    target: ibict
+    note: The initial project was mainly hosted and funded by IBICT, with support from LA Referencia.
+    verified:
+      date: 2026-12-31
+      url: https://www.dark-pid.net/
+  - predicate: is-a
+    target: persistent-identifier
+sources:
+  - url: https://www.dark-pid.net/
+    accessed: 2026-12-31
+    note: What dARK is, who hosted and funded it, architecture, and the notice against production use.
+  - url: https://zenodo.org/records/8091668
+    accessed: 2026-12-31
+    note: Presentation at Open Repositories 2023 by authors from LA Referencia, IBICT and UFABC.

@@ -1,0 +1,6 @@
+summary: dARK is a pilot, decentralised way to assign and resolve ARK identifiers, run by several institutions instead of one central service.
+relationNotes:
+  depends-on@ark: A decentralised implementation of ARK that assigns and resolves ARK identifiers.
+  funded-by@ibict: The initial project was mainly hosted and funded by IBICT, with support from LA Referencia.
+body: |-
+  dARK assigns and resolves ARK identifiers through blockchain nodes run by institutions, so that no single organisation holds the data. It aims to give persistent identifiers to research from countries where their cost is a barrier. It is meant to complement the DOI, not to replace it. IBICT hosted and funded the initial project, with support from LA Referencia. In December 2026 the project still advised against using it in production.
