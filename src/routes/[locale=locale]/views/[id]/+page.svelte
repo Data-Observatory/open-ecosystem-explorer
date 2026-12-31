@@ -50,13 +50,13 @@
 			<ul class="mt-3 space-y-2">
 				{#each question.sentences as sentence, i (i)}
 					<li>
-						<a href={href(`entity/${sentence.subject.id}`)} class={linkClass}
-							>{sentence.subject.name}</a
-						>
+						<a href={href(`entity/${sentence.subject.id}`)} class={linkClass}>
+							{sentence.subject.name}
+						</a>
 						{sentence.verb}
-						<a href={href(`entity/${sentence.object.id}`)} class={linkClass}
-							>{sentence.object.name}</a
-						>.
+						<a href={href(`entity/${sentence.object.id}`)} class={linkClass}>
+							{sentence.object.name}
+						</a>.
 					</li>
 				{/each}
 			</ul>
@@ -83,9 +83,9 @@
 					<tbody>
 						{#each question.entries as entry (entry.id)}
 							<tr class="border-b border-zinc-100 align-top">
-								<td class="py-2 pr-4"
-									><a href={href(`entity/${entry.id}`)} class={linkClass}>{entry.name}</a></td
-								>
+								<td class="py-2 pr-4">
+									<a href={href(`entity/${entry.id}`)} class={linkClass}>{entry.name}</a>
+								</td>
 								<td class="py-2 pr-4">{entry.typeLabel}</td>
 								<td class="py-2 pr-4">{entry.governance}</td>
 								{#each entry.optional as value, i (i)}
@@ -107,9 +107,9 @@
 			<ul class="mt-2 list-disc space-y-1 pl-6 text-sm">
 				{#each question.sources as source (source.url)}
 					<li class="break-words">
-						<ExternalLink href={source.url} class={linkClass}
-							>{source.title ?? source.url}</ExternalLink
-						>
+						<ExternalLink href={source.url} class={linkClass}>
+							{source.title ?? source.url}
+						</ExternalLink>
 					</li>
 				{/each}
 			</ul>

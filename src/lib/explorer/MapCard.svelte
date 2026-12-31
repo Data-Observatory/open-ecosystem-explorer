@@ -112,8 +112,9 @@
 								<span
 									aria-hidden="true"
 									class="text-zinc-400 transition-transform group-hover:translate-x-0.5 group-hover:text-blue-600"
-									>→</span
 								>
+									→
+								</span>
 							</button>
 						</li>
 					{/each}
@@ -146,14 +147,17 @@
 				<a
 					href={localeHref(locale, `entity/${node.id}`)}
 					class="text-blue-700 underline decoration-blue-700/40 underline-offset-2 hover:text-blue-900"
-					data-testid="map-entry-link">{m.map_see_entry()} <span aria-hidden="true">→</span></a
+					data-testid="map-entry-link"
 				>
+					{m.map_see_entry()} <span aria-hidden="true">→</span>
+				</a>
 				{#if node.wp}
 					<ExternalLink
 						href={node.wp}
 						class="text-blue-700 underline decoration-blue-700/40 underline-offset-2 hover:text-blue-900"
-						>{m.map_wikipedia()} <span aria-hidden="true">↗</span></ExternalLink
 					>
+						{m.map_wikipedia()} <span aria-hidden="true">↗</span>
+					</ExternalLink>
 				{/if}
 			</p>
 		</div>

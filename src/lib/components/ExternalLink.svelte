@@ -13,6 +13,6 @@
 </script>
 
 <!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external URL, never an internal route -->
-<a {href} target="_blank" rel="noopener noreferrer" class={className} {...rest}
-	>{@render children()}<span class="sr-only"> {m.opens_in_new_tab()}</span></a
->
+<a {href} target="_blank" rel="noopener noreferrer" class={className} {...rest}>
+	{@render children()}<span class="sr-only"> {m.opens_in_new_tab()}</span>
+</a>

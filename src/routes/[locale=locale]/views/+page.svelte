@@ -40,9 +40,9 @@
 						href={href(`views/${question.id}`)}
 						class="block rounded-2xl p-5 ring-1 ring-zinc-200 transition-colors hover:bg-zinc-50 hover:ring-blue-600"
 					>
-						<span class="block font-heading text-lg font-semibold text-zinc-900"
-							>{question.question}</span
-						>
+						<span class="block font-heading text-lg font-semibold text-zinc-900">
+							{question.question}
+						</span>
 						<span class="mt-1 block text-sm text-zinc-700">{question.title}</span>
 					</a>
 				</li>

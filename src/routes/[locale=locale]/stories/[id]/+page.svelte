@@ -48,8 +48,10 @@
 			<li class="flex gap-4">
 				<span
 					class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-600 font-heading text-sm font-semibold text-white"
-					aria-hidden="true">{i + 1}</span
+					aria-hidden="true"
 				>
+					{i + 1}
+				</span>
 				<div>
 					<h2 class="sr-only">{m.story_step({ n: i + 1 })}</h2>
 					<p class="leading-relaxed text-zinc-800">{step.text}</p>
@@ -59,8 +61,9 @@
 								<a
 									href={href(`entity/${entity.id}`)}
 									class="inline-block rounded-full px-3 py-1 text-zinc-800 ring-1 ring-zinc-300 hover:bg-zinc-100"
-									>{entity.name}</a
 								>
+									{entity.name}
+								</a>
 							</li>
 						{/each}
 					</ul>

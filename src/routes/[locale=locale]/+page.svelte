@@ -42,9 +42,9 @@
 	</div>
 
 	<p class="mt-5 px-4 text-center text-sm text-zinc-700">
-		<span data-testid="home-stats"
-			>{m.home_stats({ entities: data.summary.entities, relations: data.summary.relations })}</span
-		>
+		<span data-testid="home-stats">
+			{m.home_stats({ entities: data.summary.entities, relations: data.summary.relations })}
+		</span>
 		<span aria-hidden="true"> · </span>
 		<a href={localeHref(data.locale, 'glossary')} class={linkClass}>{m.home_glossary_cta()}</a>
 		<span aria-hidden="true"> · </span>
