@@ -110,6 +110,7 @@ describe('real corpus layout', () => {
 	// The label-separation pass used to stall on some graphs, so any edge edit
 	// could break the committed layout. The spiral fallback must make the
 	// no-overlap guarantee hold for arbitrary edge sets, not just today's.
+	// Eight full layouts: over Vitest's default 5 s on a slow runner, hence the explicit timeout.
 	it('stays overlap-free when the edge set changes (robust to future edits)', () => {
 		for (let seed = 1; seed <= 8; seed++) {
 			// Seeded LCG: drop ~4% of the edges, differently per seed, reproducibly.
@@ -118,7 +119,7 @@ describe('real corpus layout', () => {
 			const perturbed = realEdges.filter(() => rnd() > 0.04);
 			expect(footprintClashes(computeLayout(realNodes, perturbed)), `seed ${seed}`).toEqual([]);
 		}
-	});
+	}, 120_000);
 
 	it('keeps the default anchors well apart', () => {
 		for (const a of DEFAULT_ANCHOR_IDS) {
