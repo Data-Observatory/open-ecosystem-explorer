@@ -1,5 +1,6 @@
 summary: Red federada de ocho países latinoamericanos más España, que agrega artículos y tesis (no datos de investigación).
 relationNotes:
+  operated-by@redclara: Por un acuerdo firmado en diciembre de 2018, RedCLARA da soporte administrativo, financiero y tecnológico y puede representar legalmente a la red. LA Referencia mantiene su propio consejo directivo.
   member-of@coar: 'Figura en la página de miembros de COAR como red con sus propios miembros asociados.'
   interoperates-with@openaire: Cosecha desde nodos nacionales bajo las directrices de OpenAIRE desde 2016.
   indexes@scielo: LA Referencia indexa las colecciones nacionales de SciELO.

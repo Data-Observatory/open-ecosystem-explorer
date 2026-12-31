@@ -1,5 +1,6 @@
 summary: Federated network of eight Latin American countries plus Spain, which aggregates articles and theses (not research data).
 relationNotes:
+  operated-by@redclara: Under an agreement signed in December 2018, RedCLARA gives administrative, financial and technological support and can represent the network legally. LA Referencia keeps its own board.
   member-of@coar: 'Listed on COAR''s members page as a network with its own associated members.'
   interoperates-with@openaire: Harvests from national nodes under the OpenAIRE guidelines since 2016.
   indexes@scielo: LA Referencia indexes the national collections of SciELO.

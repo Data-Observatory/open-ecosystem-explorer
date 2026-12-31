@@ -48,11 +48,18 @@ relations:
     note: On the OpenAIRE Guidelines for repository managers since 2016.
   - predicate: operated-by
     target: redclara
-    note: Runs on technical/organisational agreements with RedCLARA's regional
-      network (not confirmed by a first-party source).
+    note: Administrative, financial and technological support under an agreement
+      signed in December 2018; the network has its own board.
     verified:
-      date: 2026-09-04
-      url: https://redclara.net/en/somos
+      date: 2026-12-31
+      url: https://www.lareferencia.info/en/alliances-and-projects/
+    sources:
+      - url: https://www.lareferencia.info/en/alliances-and-projects/
+        accessed: 2026-12-31
+        note: Describes the 2018 agreement and what RedCLARA provides under it.
+      - url: https://recursos.lareferencia.info/items/faf73b49-7d32-4b78-8830-e05cf4e297f1
+        accessed: 2026-12-31
+        note: Repository record of the signed memorandum of understanding, linked to the management agreement of 2018.
   - predicate: funded-by
     target: scoss
     note: SCOSS-funded infrastructure since its first funding cycle.
