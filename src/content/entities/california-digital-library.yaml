@@ -18,9 +18,12 @@ relations:
   - predicate: member-of
     target: datacite
     note: 'Member of DataCite that leads a consortium.'
+    verified:
+      date: 2026-12-31
+      url: https://api.datacite.org/providers/cdlco
     sources:
       - url: https://api.datacite.org/providers/cdlco
-        accessed: 2026-11-13
+        accessed: 2026-12-31
         note: 'DataCite''s own provider record: memberType consortium.'
       - url: https://www.wikidata.org/wiki/Q5020447#P463
         accessed: 2026-11-13
