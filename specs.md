@@ -718,6 +718,7 @@ Derived from the source memo, corrected against primary sources (A.4). Each row 
 - **Layer is derived from type** (§5.1), declared once in `vocab/entity-types.yaml`. The memo treats layers as categories of thing, not properties of individual things, so deriving them keeps C1 intact.
 - **`community` vs `coalition`** are kept apart because [M§1] separates them explicitly: *"las comunidades que escriben esos estándares, y las coaliciones políticas que empujan los cambios."*
 - **The regional layer** [M§6] is the memo's own addition outside the four-layer stack. It is defined by *scope* — supra-institutional, cross-country — not by geography, which is `geography[]`. That is what lets OpenAIRE (Europe), LA Referencia (Latin America) and GBIF (global) share it without the word "regional" becoming a lie.
+- **arXiv is a `publishing-platform`** (`platformKind: preprint-server`), not a `repository`. It publishes preprints from any institution under its own admission criteria (moderation), which is the definition of the type. That it also keeps what is deposited does not change the type: a `repository` here belongs to the `institutional-system` layer, and arXiv is not an institution's system.
 - **A thing and its operator are separate entities.** ORCID the identifier is not ORCID the non-profit agency; DOI the identifier is not DataCite or Crossref. This is what makes [M§1]'s two questions — which layer, who governs — answerable per node.
 
 ### A.1b Growth of the seed set beyond the memo

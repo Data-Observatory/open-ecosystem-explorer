@@ -164,16 +164,6 @@ Labels: `modelling`, `unverified`
 
 Resolved on 2026-12-31. Neither is listed among the 998 signatories of the Agreement published on `coara.org`, nor on the coalition's membership page (both read in full; OpenAIRE is in both). No edge is added.
 
-### 3.3 arXiv layer
-
-Issue: #21
-
-Labels: `modelling`
-
-`arxiv.yaml` is typed `publishing-platform` (`platformKind: preprint-server`) while `specs.md` (A.1 appendix examples, around lines 734 and 774) lists arXiv as a `repository` ("institutional-system"). The spec and the data disagree.
-
-To do: decide the type (a preprint server fits `publishing-platform`, but arXiv is also a deposit-and-preservation service), then align `specs.md`, the entity and the layer-grouped views.
-
 ### 3.4 Sherpa Romeo / Open Policy Finder merge
 
 Issue: #22
